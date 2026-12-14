@@ -1,0 +1,777 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>路边烧烤_街头炭火烤串攻略_城市夜市宵夜指南</title>
+<meta name="description" content="路边烧烤品牌官网，专注街头炭火烤串与夜市宵夜体验，提供菜单推荐、食材解析、门店资讯、加盟合作与烧烤文化内容。">
+<meta name="keywords" content="路边烧烤,街头烧烤,炭火烤串,夜市宵夜,烧烤攻略">
+<meta name="theme-color" content="#1d2b2a">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#d9481f;
+  --brand-dark:#a83212;
+  --brand-soft:#ffe9df;
+  --ink:#1d2b2a;
+  --ink-2:#42514f;
+  --muted:#6f7f7c;
+  --line:#dfe6e4;
+  --bg:#f6f8f7;
+  --card:#ffffff;
+  --gold:#f0a52c;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(29,43,42,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+ul{list-style:none;padding:0;margin:0}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;letter-spacing:.01em}
+h2{font-size:clamp(1.5rem,2.6vw,2.1rem)}
+h3{font-size:clamp(1.1rem,1.5vw,1.3rem)}
+p{margin:0 0 1em}
+.container{width:min(1180px,92vw);margin:0 auto}
+.section{padding:clamp(48px,7vw,84px) 0}
+.section-head{max-width:760px;margin-bottom:clamp(28px,4vw,44px)}
+.section-head p{color:var(--ink-2);margin:0}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--brand-dark);background:var(--brand-soft);
+  padding:.32rem .8rem;border-radius:999px;margin-bottom:.9rem;font-weight:700;
+}
+/* 顶部条 */
+.topbar{background:var(--ink);color:#dce6e4;font-size:.82rem;padding:.5rem 0}
+.topbar .container{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.topbar strong{color:#ffb894}
+/* 导航 */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);transition:box-shadow .25s}
+.site-header.scrolled{box-shadow:0 6px 20px rgba(29,43,42,.08)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.25rem;color:var(--ink)}
+.logo-mark{width:38px;height:38px;border-radius:11px;background:linear-gradient(140deg,var(--brand),var(--gold));display:grid;place-items:center;color:#fff;font-size:1.05rem;box-shadow:0 6px 14px rgba(217,72,31,.32)}
+.logo small{display:block;font-size:.65rem;letter-spacing:.18em;color:var(--muted);font-weight:600}
+.nav-links{display:flex;align-items:center;gap:.3rem}
+.nav-links a{padding:.5rem .72rem;border-radius:9px;font-size:.94rem;color:var(--ink-2);transition:background .2s,color .2s}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-soft);color:var(--brand-dark);outline:none}
+.nav-actions{display:flex;align-items:center;gap:.5rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.62rem 1.15rem;border-radius:999px;border:1px solid transparent;
+  font-weight:700;font-size:.92rem;transition:transform .18s,box-shadow .18s,background .2s,color .2s;
+}
+.btn:focus-visible{outline:3px solid rgba(217,72,31,.45);outline-offset:2px}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 18px rgba(217,72,31,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-dark)}
+.nav-toggle{display:none;background:#fff;border:1px solid var(--line);border-radius:10px;padding:.45rem .6rem}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--ink);margin:4px 0;border-radius:2px;transition:.25s}
+.nav-toggle.open span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.nav-toggle.open span:nth-child(2){opacity:0}
+.nav-toggle.open span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+/* Hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(120deg,#16211f,#243634 55%,#3a2519)}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 78% 18%,rgba(240,165,44,.28),transparent 52%)}
+.hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(24px,4vw,56px);align-items:center;padding:clamp(52px,7vw,92px) 0}
+.hero-copy{color:#fff}
+.hero-copy .eyebrow{background:rgba(255,255,255,.12);color:#ffcf9d}
+.hero-copy h1{font-size:clamp(2rem,4.4vw,3.35rem);margin-bottom:.5em}
+.hero-copy h1 span{color:#ffb068}
+.hero-copy p{color:#c7d6d3;max-width:52ch;font-size:1.02rem}
+.hero-cta{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.6rem}
+.hero-cta .btn-ghost{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.3);color:#fff}
+.hero-cta .btn-ghost:hover{background:rgba(255,255,255,.2)}
+.hero-stats{display:flex;gap:1.8rem;margin-top:2.2rem;flex-wrap:wrap}
+.hero-stats b{display:block;font-size:1.6rem;color:#ffb068;line-height:1.2}
+.hero-stats span{font-size:.82rem;color:#9fb4b0}
+.hero-media{position:relative}
+.hero-media img{border-radius:22px;box-shadow:0 26px 50px rgba(0,0,0,.42);object-fit:cover;aspect-ratio:4/3;width:100%}
+.hero-badge{
+  position:absolute;left:-10px;bottom:22px;background:#fff;border-radius:14px;padding:.7rem 1rem;
+  box-shadow:var(--shadow);display:flex;align-items:center;gap:.6rem;font-size:.85rem;color:var(--ink)
+}
+.hero-badge i{width:10px;height:10px;border-radius:50%;background:#28b45a;box-shadow:0 0 0 5px rgba(40,180,90,.18)}
+/* 通用卡片 */
+.grid{display:grid;gap:clamp(16px,2vw,26px)}
+.grid-3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.grid-2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.grid-4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(18px,2vw,26px);transition:transform .22s,box-shadow .22s,border-color .22s
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#e8c3b3}
+.card h3{margin-bottom:.4em}
+.card p{color:var(--ink-2);font-size:.94rem;margin-bottom:0}
+.card .icon{width:44px;height:44px;border-radius:12px;background:var(--brand-soft);color:var(--brand-dark);display:grid;place-items:center;font-weight:800;margin-bottom:.9rem}
+/* 品牌故事 */
+.story{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,54px);align-items:center}
+.story-media img{border-radius:20px;box-shadow:var(--shadow)}
+.story-list li{display:flex;gap:.75rem;padding:.55rem 0;color:var(--ink-2);font-size:.95rem}
+.story-list li::before{content:"▸";color:var(--brand);font-weight:800}
+/* 筛选区 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42rem 1rem;font-size:.88rem;
+  color:var(--ink-2);transition:.2s
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 14px rgba(217,72,31,.24)}
+.chip:focus-visible{outline:3px solid rgba(217,72,31,.4);outline-offset:2px}
+.search-box{margin-left:auto;display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.32rem .5rem .32rem 1rem}
+.search-box input{border:none;outline:none;font-size:.9rem;width:170px;background:transparent;color:var(--ink)}
+.search-box button{border:none;background:var(--ink);color:#fff;border-radius:999px;padding:.36rem .9rem;font-size:.82rem}
+.menu-card{position:relative;overflow:hidden}
+.menu-card .thumb{position:relative;margin:calc(clamp(18px,2vw,26px) * -1) calc(clamp(18px,2vw,26px) * -1) 1rem;overflow:hidden}
+.menu-card .thumb img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.menu-card:hover .thumb img{transform:scale(1.06)}
+.price-tag{position:absolute;right:12px;bottom:12px;background:rgba(29,43,42,.86);color:#fff;font-size:.8rem;padding:.22rem .7rem;border-radius:999px}
+.meta{display:flex;align-items:center;gap:.7rem;flex-wrap:wrap;font-size:.8rem;color:var(--muted);margin-top:.9rem}
+.tag{background:var(--brand-soft);color:var(--brand-dark);border-radius:6px;padding:.1rem .5rem;font-size:.75rem;font-weight:700}
+.like-btn{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:.28rem .78rem;font-size:.82rem;color:var(--ink-2);transition:.2s
+}
+.like-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.like-btn.liked{background:var(--brand-soft);border-color:#f0bda9;color:var(--brand-dark);font-weight:700}
+.like-btn.liked .heart{transform:scale(1.2)}
+.heart{display:inline-block;transition:transform .2s}
+.empty{display:none;text-align:center;color:var(--muted);padding:2rem;border:1px dashed var(--line);border-radius:var(--radius)}
+/* 食材解析 */
+.ingredient-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2vw,24px)}
+.ing-item{display:flex;gap:1rem;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;transition:.22s}
+.ing-item:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.ing-item img{width:70px;height:70px;border-radius:12px;object-fit:cover;flex:0 0 auto}
+.ing-item h3{font-size:1rem;margin-bottom:.2em}
+.ing-item p{font-size:.88rem;color:var(--ink-2);margin:0}
+/* 数据/时间线 */
+.timeline{position:relative;padding-left:1.6rem}
+.timeline::before{content:"";position:absolute;left:6px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--brand),var(--gold))}
+.timeline li{position:relative;padding:.5rem 0 1.2rem}
+.timeline li::before{content:"";position:absolute;left:-1.6rem;top:.85rem;width:12px;height:12px;border-radius:50%;background:#fff;border:3px solid var(--brand)}
+.timeline b{display:block;color:var(--brand-dark)}
+.timeline span{font-size:.92rem;color:var(--ink-2)}
+/* 评价 */
+.review-wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2vw,24px)}
+.review{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;display:flex;flex-direction:column;gap:.6rem;transition:.22s}
+.review:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.review .stars{color:var(--gold);letter-spacing:.1em;font-size:.95rem}
+.review p{font-size:.92rem;color:var(--ink-2);margin:0}
+.review .who{display:flex;align-items:center;gap:.6rem;margin-top:auto;font-size:.85rem}
+.avatar{width:36px;height:36px;border-radius:50%;background:linear-gradient(140deg,var(--brand),var(--gold));color:#fff;display:grid;place-items:center;font-weight:700;font-size:.85rem}
+/* 常见问题 */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:none;padding:1rem 1.2rem;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-weight:700;font-size:.98rem;color:var(--ink)
+}
+.faq-q:hover{color:var(--brand-dark)}
+.faq-q .arrow{transition:transform .25s;color:var(--brand)}
+.faq-item.open .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:260px;padding-bottom:1.1rem}
+.faq-a p{font-size:.93rem;color:var(--ink-2);margin:0}
+/* 订阅/合作 */
+.cta-band{
+  background:linear-gradient(120deg,var(--ink),#314744);color:#fff;border-radius:24px;
+  padding:clamp(28px,4vw,48px);display:grid;grid-template-columns:1.2fr .8fr;gap:clamp(20px,3vw,40px);align-items:center;
+  position:relative;overflow:hidden
+}
+.cta-band::after{content:"";position:absolute;right:-60px;top:-60px;width:240px;height:240px;border-radius:50%;background:radial-gradient(circle,rgba(240,165,44,.3),transparent 70%)}
+.cta-band h2{color:#fff;position:relative}
+.cta-band p{color:#c4d4d1;margin-bottom:0}
+.form-row{display:flex;gap:.6rem;flex-wrap:wrap;position:relative}
+.form-row input{flex:1 1 190px;padding:.72rem 1rem;border-radius:999px;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.1);color:#fff;font-size:.92rem;outline:none}
+.form-row input::placeholder{color:#a6bbb7}
+.form-row input:focus{border-color:#ffb068;background:rgba(255,255,255,.16)}
+.form-note{font-size:.8rem;color:#9fb4b0;margin-top:.6rem}
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,24px);background:var(--ink);color:#fff;
+  padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;box-shadow:0 12px 30px rgba(0,0,0,.28);
+  opacity:0;pointer-events:none;transition:.3s;z-index:99
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.top-btn{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;border:none;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:0 10px 24px rgba(217,72,31,.35);
+  opacity:0;pointer-events:none;transition:.25s;z-index:60
+}
+.top-btn.show{opacity:1;pointer-events:auto}
+.top-btn:hover{background:var(--brand-dark);transform:translateY(-3px)}
+/* 页脚 */
+.site-footer{background:var(--ink);color:#b9cbc8;padding:clamp(40px,5vw,64px) 0 24px;margin-top:clamp(40px,6vw,80px)}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:clamp(20px,3vw,40px)}
+.site-footer h4{color:#fff;font-size:1rem;margin:0 0 .9rem}
+.site-footer a{color:#b9cbc8;font-size:.9rem;transition:color .2s}
+.site-footer a:hover{color:#ffb068}
+.site-footer li{padding:.28rem 0}
+.footer-brand p{font-size:.9rem;max-width:34ch}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8ba29f}
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:32px}
+  .hero-media{order:-1;max-width:620px}
+  .grid-4{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta-band{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-links{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:.5rem .8rem 1rem;gap:.2rem;
+    display:none;box-shadow:0 12px 24px rgba(29,43,42,.1)
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.72rem .6rem}
+  .nav-toggle{display:block;order:3}
+  .nav-actions .btn-ghost{display:none}
+  .grid-3,.grid-2,.ingredient-row,.review-wrap{grid-template-columns:1fr}
+  .story{grid-template-columns:1fr}
+  .grid-4{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%}
+  .hero-stats{gap:1.2rem}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<div class="topbar">
+  <div class="container">
+    <span>每晚 17:30 开炉 · 炭火现烤不隔夜 · 全国 <strong>86</strong> 家夜市门店</span>
+    <span>咨询热线：400-861-2077</span>
+  </div>
+</div>
+
+<header class="site-header" id="top">
+  <div class="container nav">
+    <a class="logo" href="#top" aria-label="路边烧烤首页">
+      <span class="logo-mark">烤</span>
+      <span>路边烧烤<small>LU BIAN BBQ</small></span>
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#flavor">风味主张</a>
+      <a href="#menu">炭火菜单</a>
+      <a href="#material">食材解析</a>
+      <a href="#night">夜市档期</a>
+      <a href="#review">食客口碑</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="btn btn-ghost" href="#contact">合作咨询</a>
+      <a class="btn btn-primary" href="#menu">查看菜单</a>
+      <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <span class="eyebrow">Street Fire · Night Flavor</span>
+        <h1>一炉炭火，烤出<span>路边烧烤</span>的城市烟火气</h1>
+        <p>路边烧烤的魅力，从来不在精致的摆盘，而在深夜街头那一声“滋滋”作响。我们坚持炭火现穿现烤、食材当日直采，用一层恰到好处的椒盐与孜然，把城市夜晚的热闹与胃口一起点燃。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#menu">浏览招牌烤串</a>
+          <a class="btn btn-ghost" href="#night">查看夜市档期</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>86</b><span>夜市合作门店</span></div>
+          <div><b>42</b><span>款炭火烤串</span></div>
+          <div><b>11年</b><span>街头烤制经验</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1000&q=80" alt="路边烧烤摊炭火现烤烤串的街头场景" width="1000" height="750" loading="eager">
+        <div class="hero-badge"><i></i> 今晚 18:00 起 · 炭火炉已预热</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="flavor">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Flavor</span>
+        <h2>路边烧烤的四条风味主张</h2>
+        <p>烧烤好不好吃，取决于火候、食材和调味三件事。我们把路边烧烤的粗犷与克制放在同一张烤网上，让每一串都既有街头的痛快，也有回味的层次。</p>
+      </div>
+      <div class="grid grid-4">
+        <article class="card">
+          <div class="icon">火</div>
+          <h3>炭火直烤</h3>
+          <p>选用果木炭与竹炭搭配，炉温稳定在 230℃ 上下。炭火的对流热能让肉汁锁在纤维里，表面带一层轻微焦香，这是电烤炉难以复制的路边烧烤质感。</p>
+        </article>
+        <article class="card">
+          <div class="icon">鲜</div>
+          <h3>当日现穿</h3>
+          <p>肉类凌晨到店、午间分切穿串，蔬菜按批次清洗沥干。短保鲜、短流程，让夜间出摊时的每一串都保持新鲜弹性，不靠重料掩盖食材本身的味道。</p>
+        </article>
+        <article class="card">
+          <div class="icon">香</div>
+          <h3>三段撒料</h3>
+          <p>起烤前薄盐定底味，七分熟撒孜然与辣椒面，出炉前补一层复合干料。分次撒料避免焦苦，也让香气在咀嚼时逐层释放。</p>
+        </article>
+        <article class="card">
+          <div class="icon">净</div>
+          <h3>明档可见</h3>
+          <p>开放式烤台、透明食材柜、现场穿串台，顾客站在路边就能看清全过程。路边烧烤的信任感，来自看得见的干净与利落。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="story" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container story">
+      <div class="story-media">
+        <img src="https://images.unsplash.com/photo-1529193591184-b1d58069ecdd?auto=format&fit=crop&w=900&q=80" alt="老师傅在路边烧烤炉前翻动烤串的特写" width="900" height="680" loading="lazy">
+      </div>
+      <div>
+        <span class="eyebrow">About</span>
+        <h2>从一辆推车，到一条街的深夜记忆</h2>
+        <p>2015 年，路边烧烤的起点只是一辆改装三轮车和一口旧烤炉。夏天在巷口，冬天在桥下，熟客越来越多，摊子也慢慢变成一条街上最难空位的摊位。</p>
+        <p>后来我们把这套街头逻辑带进了门店：不做包间、不设最低消费、桌椅摆在门口，路过的行人和刚下班的上班族都能坐下来。路边烧烤的本质，是低门槛的快乐，而不是高消费的仪式。</p>
+        <ul class="story-list">
+          <li>炭火炉每两小时清灰一次，保证受热均匀</li>
+          <li>竹签统一浸泡、消毒后使用，杜绝毛刺与异味</li>
+          <li>调料按周配比，避免长期存放受潮结块</li>
+          <li>夜间收摊食材不过夜，剩余蔬菜当日报损处理</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="menu">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Menu</span>
+        <h2>炭火菜单：按口味与场景挑一串</h2>
+        <p>点击下方标签快速筛选，也可以直接搜索关键词查找你想要的烤串。所有价格为人均参考区间，不同城市门店略有浮动。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="菜单筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="meat">肉类</button>
+        <button class="chip" data-filter="veg">时蔬</button>
+        <button class="chip" data-filter="seafood">海鲜</button>
+        <button class="chip" data-filter="staple">主食</button>
+        <div class="search-box">
+          <input type="search" id="menuSearch" placeholder="搜索烤串名称" aria-label="搜索烤串名称">
+          <button type="button" id="searchClear">清空</button>
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="menuGrid">
+        <article class="card menu-card" data-cat="meat" data-name="炭烤羊肉串">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1529193591184-b1d58069ecdd?auto=format&fit=crop&w=700&q=80" alt="路边烧烤招牌炭烤羊肉串成品" width="700" height="440" loading="lazy"><span class="price-tag">¥6/串</span></div>
+          <h3>炭烤羊肉串</h3>
+          <p>选后腿肉与肥瘦相间的羊腰油共同穿串，炭火猛烤至表面微焦，油脂渗入瘦肉，孜然香气在出炉瞬间散开。</p>
+          <div class="meta"><span class="tag">肉类</span><button class="like-btn" data-count="128"><span class="heart">♥</span><span class="num">128</span></button></div>
+        </article>
+
+        <article class="card menu-card" data-cat="meat" data-name="秘制烤五花肉">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1600628421055-4d30de868b8f?auto=format&fit=crop&w=700&q=80" alt="路边烧烤五花肉串烤至焦脆的成品图" width="700" height="440" loading="lazy"><span class="price-tag">¥7/串</span></div>
+          <h3>秘制烤五花肉</h3>
+          <p>带皮五花切条，先烤肉面再放慢火逼油，皮脆肉糯，配生蒜和辣椒干碟，是路边烧烤摊上最经得起回味的经典。</p>
+          <div class="meta"><span class="tag">肉类</span><button class="like-btn" data-count="96"><span class="heart">♥</span><span class="num">96</span></button></div>
+        </article>
+
+        <article class="card menu-card" data-cat="veg" data-name="蒜香烤茄子">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=700&q=80" alt="路边烧烤蒜香烤茄子配小米辣" width="700" height="440" loading="lazy"><span class="price-tag">¥15/份</span></div>
+          <h3>蒜香烤茄子</h3>
+          <p>整只茄子烤软后剖开铺蒜蓉小米辣，再回炉三分钟。茄子吸饱油香又不过分软塌，是夜市上最常见的“解腻担当”。</p>
+          <div class="meta"><span class="tag">时蔬</span><button class="like-btn" data-count="112"><span class="heart">♥</span><span class="num">112</span></button></div>
+        </article>
+
+        <article class="card menu-card" data-cat="seafood" data-name="锡纸烤生蚝">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1565680018434-b513d5e5fd47?auto=format&fit=crop&w=700&q=80" alt="路边烧烤锡纸烤生蚝配蒜蓉粉丝" width="700" height="440" loading="lazy"><span class="price-tag">¥12/只</span></div>
+          <h3>锡纸烤生蚝</h3>
+          <p>生蚝刷净后带壳烤，铺蒜蓉粉丝与少许豉油，炭火加热至蚝肉微微收缩即可。汁水丰盈，适合放在宵夜桌的中间位置。</p>
+          <div class="meta"><span class="tag">海鲜</span><button class="like-btn" data-count="143"><span class="heart">♥</span><span class="num">143</span></button></div>
+        </article>
+
+        <article class="card menu-card" data-cat="veg" data-name="孜然烤玉米">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1551754655-cd27e38d2076?auto=format&fit=crop&w=700&q=80" alt="路边烧烤炭烤玉米刷油撒孜然" width="700" height="440" loading="lazy"><span class="price-tag">¥8/段</span></div>
+          <h3>孜然烤玉米</h3>
+          <p>水果玉米切段刷薄油慢烤，表面结出焦糖色斑点再撒孜然。甜味与炭香叠加，是儿童和深夜轻食人群都爱点的一款。</p>
+          <div class="meta"><span class="tag">时蔬</span><button class="like-btn" data-count="74"><span class="heart">♥</span><span class="num">74</span></button></div>
+        </article>
+
+        <article class="card menu-card" data-cat="staple" data-name="炭火烤馒头片">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=700&q=80" alt="路边烧烤炭火烤馒头片刷酱撒芝麻" width="700" height="440" loading="lazy"><span class="price-tag">¥4/串</span></div>
+          <h3>炭火烤馒头片</h3>
+          <p>厚切馒头片刷一层葱油酱，烤至边缘金黄酥脆。路边烧烤收尾时来一串，把口腔里的辛香压回温和，是很实在的收场。</p>
+          <div class="meta"><span class="tag">主食</span><button class="like-btn" data-count="58"><span class="heart">♥</span><span class="num">58</span></button></div>
+        </article>
+
+        <article class="card menu-card" data-cat="meat" data-name="炭烤鸡翅中">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1608039755401-742074f0548d?auto=format&fit=crop&w=700&q=80" alt="路边烧烤蜜汁炭烤鸡翅中" width="700" height="440" loading="lazy"><span class="price-tag">¥9/串</span></div>
+          <h3>炭烤鸡翅中</h3>
+          <p>鸡翅提前用姜汁与盐腌制，烤时每隔两分钟翻面，最后刷薄蜜收色。皮脆肉嫩，是路边烧烤摊翻台率最高的一款。</p>
+          <div class="meta"><span class="tag">肉类</span><button class="like-btn" data-count="131"><span class="heart">♥</span><span class="num">131</span></button></div>
+        </article>
+
+        <article class="card menu-card" data-cat="seafood" data-name="蒜蓉烤扇贝">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1615141982883-c7ad0e69fd62?auto=format&fit=crop&w=700&q=80" alt="路边烧烤蒜蓉粉丝烤扇贝" width="700" height="440" loading="lazy"><span class="price-tag">¥10/只</span></div>
+          <h3>蒜蓉烤扇贝</h3>
+          <p>扇贝肉厚实，铺粉丝与蒜蓉后淋一勺清油，炭火逼出海鲜本身的甜。趁热吃，粉丝吸满汤汁才算完整。</p>
+          <div class="meta"><span class="tag">海鲜</span><button class="like-btn" data-count="87"><span class="heart">♥</span><span class="num">87</span></button></div>
+        </article>
+
+        <article class="card menu-card" data-cat="veg" data-name="烤韭菜">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=700&q=80" alt="路边烧烤炭烤韭菜撒辣椒面" width="700" height="440" loading="lazy"><span class="price-tag">¥5/串</span></div>
+          <h3>烤韭菜</h3>
+          <p>整把小韭菜捆扎上架，快速翻烤保住水分，出炉前撒辣椒面。路边烧烤桌上解腻的一把绿，价格便宜却常被加单。</p>
+          <div class="meta"><span class="tag">时蔬</span><button class="like-btn" data-count="63"><span class="heart">♥</span><span class="num">63</span></button></div>
+        </article>
+      </div>
+      <p class="empty" id="emptyTip">没有找到匹配的烤串，试试更简短的关键词，或切换到“全部”查看完整菜单。</p>
+    </div>
+  </section>
+
+  <section class="section" id="material" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Ingredient</span>
+        <h2>食材解析：路边烧烤凭什么让人上头</h2>
+        <p>街边烧烤的味道并不神秘，关键是食材与处理的细节。以下五类核心食材，决定了大部分烤串的底味走向。</p>
+      </div>
+      <div class="ingredient-row">
+        <article class="ing-item">
+          <img src="https://images.unsplash.com/photo-1603360946369-dc9bb6258143?auto=format&fit=crop&w=200&q=80" alt="切块穿签的羊肉食材" width="200" height="200" loading="lazy">
+          <div><h3>羊肉</h3><p>后腿瘦肉配腰油，肥瘦比例约三比一，炭烤时靠油脂回润，避免干柴。</p></div>
+        </article>
+        <article class="ing-item">
+          <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=200&q=80" alt="新鲜五花肉条准备穿串" width="200" height="200" loading="lazy">
+          <div><h3>五花肉</h3><p>带皮层烤更脆，先把皮面贴近炭火定型，再整体慢烤逼出多余油脂。</p></div>
+        </article>
+        <article class="ing-item">
+          <img src="https://images.unsplash.com/photo-1518977676601-b53f82aba655?auto=format&fit=crop&w=200&q=80" alt="整只茄子用于烧烤" width="200" height="200" loading="lazy">
+          <div><h3>茄子</h3><p>选皮薄肉厚的中等茄子，整只烤软后剖开，纤维不散、蒜香更挂得住。</p></div>
+        </article>
+        <article class="ing-item">
+          <img src="https://images.unsplash.com/photo-1510130387422-82bed34b37e9?auto=format&fit=crop&w=200&q=80" alt="带壳生蚝作为烧烤海鲜" width="200" height="200" loading="lazy">
+          <div><h3>生蚝</h3><p>壳型饱满、闭口紧闭为佳。带壳烤能保住汁水，蒜蓉只做提味不抢味。</p></div>
+        </article>
+        <article class="ing-item">
+          <img src="https://images.unsplash.com/photo-1516303088767-3de4f4b1c7d1?auto=format&fit=crop&w=200&q=80" alt="烧烤用孜然与辣椒干料" width="200" height="200" loading="lazy">
+          <div><h3>干料</h3><p>孜然、辣椒面、芝麻、盐按比例调配，现混现用，香气比预包装料更立体。</p></div>
+        </article>
+        <article class="ing-item">
+          <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=200&q=80" alt="炭火旁摆放的竹签与蔬菜" width="200" height="200" loading="lazy">
+          <div><h3>竹签</h3><p>统一长度浸泡后使用，穿制时留出握手位，出炉不烫手也不易断签。</p></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="night">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Night Market</span>
+        <h2>夜市档期与门店动态</h2>
+        <p>路边烧烤的营业节奏跟城市作息同步。以下是近期开放的夜市档期与门店活动安排。</p>
+      </div>
+      <div class="grid grid-2">
+        <div class="card">
+          <h3>本周夜市开放安排</h3>
+          <ul class="timeline">
+            <li><b>朝阳市集 · 夜市东段</b><span>周一至周日 17:30—次日 01:00，露天炭火区设 24 张折叠桌。</span></li>
+            <li><b>滨江步道 · 桥下档口</b><span>周三至周日 18:00—24:00，主打羊肉串与烤生蚝。</span></li>
+            <li><b>老城巷口 · 校门夜市</b><span>每日 17:00—23:00，学生套餐与烤蔬菜拼盘同步供应。</span></li>
+            <li><b>望湖广场 · 露台档口</b><span>周五、周六延长至 01:30，增设现场穿串体验位。</span></li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>门店近况与活动</h3>
+          <p>12 月起，路边烧烤在全国 86 家夜市门店同步上线“冬夜暖炉”计划：每桌赠送一份炭火保温炉，延长食物最佳口感时间；晚 22 点后到店，羊肉串第二串起享受会员价。</p>
+          <p>同时，各门店的明档穿串台已全部完成改造，顾客可以现场观看穿串过程，也可以在店员指导下体验穿一串属于自己的烤串，适合朋友聚餐和亲子场景。</p>
+          <p>针对外卖场景，我们调整了打包方案：烤串分层码放、独立透气孔设计，减少配送过程中表面回软的问题，让路边烧烤的味道尽量保留到打开盒子的那一刻。</p>
+          <div class="meta"><span class="tag">持续更新</span><span>更新于 2026年12月</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="review" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Review</span>
+        <h2>食客口碑：来自深夜的真实反馈</h2>
+        <p>我们整理了近期食客在夜市现场留下的评价，涵盖口味、环境与服务三个维度。</p>
+      </div>
+      <div class="review-wrap">
+        <article class="review">
+          <div class="stars" aria-label="五星评价">★★★★★</div>
+          <p>“下班晚了没地方吃饭，就爱这种路边烧烤。羊肉串火候到位，肥的部分烤得焦香不腻，配一瓶冰啤酒刚刚好。”</p>
+          <div class="who"><span class="avatar">陈</span><span>陈先生 · 滨江步道档口</span></div>
+        </article>
+        <article class="review">
+          <div class="stars" aria-label="五星评价">★★★★★</div>
+          <p>“第一次带孩子来，最满意的是食材柜能看见，穿串过程也清清楚楚。烤玉米和烤馒头片孩子很喜欢。”</p>
+          <div class="who"><span class="avatar">林</span><span>林女士 · 望湖广场档口</span></div>
+        </article>
+        <article class="review">
+          <div class="stars" aria-label="四星半评价">★★★★☆</div>
+          <p>“蒜香烤茄子是我每次必点，蒜蓉给得足。人多的时候要等位，但夜市氛围好，坐着聊几句就轮到了。”</p>
+          <div class="who"><span class="avatar">周</span><span>周同学 · 校门夜市</span></div>
+        </article>
+        <article class="review">
+          <div class="stars" aria-label="五星评价">★★★★★</div>
+          <p>“锡纸烤生蚝汁水很足，粉丝吸满了汤汁。店里翻台快，炭火炉一直在烧，端上来的串都是热乎的。”</p>
+          <div class="who"><span class="avatar">吴</span><span>吴先生 · 朝阳市集</span></div>
+        </article>
+        <article class="review">
+          <div class="stars" aria-label="五星评价">★★★★★</div>
+          <p>“老板会提醒哪几串要先吃，火候刚好。喜欢这种路边烧烤的实在劲儿，吃完不觉得嘴里发干。”</p>
+          <div class="who"><span class="avatar">赵</span><span>赵女士 · 老城巷口</span></div>
+        </article>
+        <article class="review">
+          <div class="stars" aria-label="四星半评价">★★★★☆</div>
+          <p>“冬夜坐在外面有点冷，但他们发了保温炉，串放久了也不凉。五花肉烤得脆，排队值了。”</p>
+          <div class="who"><span class="avatar">何</span><span>何先生 · 滨江步道档口</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>常见问题</h2>
+        <p>关于路边烧烤的营业时间、就餐方式与合作咨询，这里集中解答。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">路边烧烤一般几点开始营业？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>多数夜市档口在 17:00 至 18:00 之间点火开炉，营业至 23:00 或次日凌晨 01:00。不同城市的档期略有差异，可参考上方“本周夜市开放安排”。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以提前预订座位吗？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>路边烧烤以现场就餐为主，暂不支持提前订座。4 人以上聚餐可在当日 16:00 前通过合作咨询电话登记，门店会预留折叠桌位。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">烤串的辣度可以调整吗？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>可以。点单时说明“微辣、中辣、特辣”或“不辣”，烤制过程中会按需减少辣椒面用量，干碟可单独提供。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">食材是否当天采购当天使用？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>肉类与海鲜当日到店、当日处理，蔬菜按批次配送。收摊后剩余食材不过夜，蔬菜与半成品均当日报损。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何申请加盟合作？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>可在页面下方“合作咨询”区域留下联系方式，我们会在 3 个工作日内联系。合作需具备合法经营场地与食品安全相关资质。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">烤串可以打包带走吗？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>支持打包。使用分层透气打包盒，烤串码放后保留散热孔，减少表面回软。建议打包后在 30 分钟内食用，风味最佳。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2>把路边烧烤的烟火气，带到你的城市</h2>
+          <p>无论你想开一间夜市档口，还是想了解品牌合作细节，留下联系方式，我们会把完整资料与门店清单发给你。</p>
+        </div>
+        <div>
+          <form class="form-row" id="leadForm" novalidate>
+            <input type="text" id="leadName" placeholder="您的称呼" aria-label="您的称呼">
+            <input type="tel" id="leadPhone" placeholder="联系电话" aria-label="联系电话">
+            <button type="submit" class="btn btn-primary">提交咨询</button>
+          </form>
+          <p class="form-note" id="leadNote">提交后 3 个工作日内答复，信息仅用于合作联系。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h4>路边烧烤</h4>
+        <p>专注街头炭火烤串与夜市宵夜体验，用一炉炭火连接城市夜晚与真实胃口。炭火现烤，当日鲜穿，明档可见。</p>
+      </div>
+      <div>
+        <h4>菜单导航</h4>
+        <ul>
+          <li><a href="#menu">炭火菜单</a></li>
+          <li><a href="#material">食材解析</a></li>
+          <li><a href="#night">夜市档期</a></li>
+          <li><a href="#review">食客口碑</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>了解我们</h4>
+        <ul>
+          <li><a href="#flavor">风味主张</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">合作咨询</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系方式</h4>
+        <ul>
+          <li>热线：400-861-2077</li>
+          <li>邮箱：hello@lubianbbq.example</li>
+          <li>地址：各大城市夜市合作档口</li>
+          <li>营业：17:30—次日 01:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 路边烧烤 LU BIAN BBQ · 保留所有权利</span>
+      <span>炭火现烤 · 当日鲜穿 · 夜市宵夜</span>
+    </div>
+  </div>
+</footer>
+
+<button class="top-btn" id="topBtn" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FoodEstablishment",
+  "name":"路边烧烤",
+  "alternateName":"LU BIAN BBQ",
+  "description":"路边烧烤品牌官网，专注街头炭火烤串与夜市宵夜体验，提供炭火菜单、食材解析、夜市档期与品牌合作信息。",
+  "servesCuisine":"烧烤",
+  "priceRange":"¥¥",
+  "url":"https://www.lubianbbq.example/",
+  "telephone":"400-861-2077",
+  "openingHours":"Mo-Su 17:30-01:00",
+  "address":{"@type":"PostalAddress","addressLocality":"夜市合作档口","addressCountry":"CN"},
+  "aggregateRating":{"@type":"AggregateRating","ratingValue":"4.8","reviewCount":"2046"}
+}
+</script>
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var navLinks=document.getElementById('navLinks');
+  navToggle.addEventListener('click',function(){
+    var open=navLinks.classList.toggle('open');
+    navToggle.classList.toggle('open',open);
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  navLinks.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      navLinks.classList.remove('open');
+      navToggle.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  var header=document.querySelector('.site-header');
+  var topBtn=document.getElementById('topBtn');
+  window.addEventListener('scroll',function(){
+    var y=window.pageYOffset;
+    header.classList.toggle('scrolled',y>10);
+    topBtn.classList.toggle('show',y>520);
+  },{passive:true});
+  topBtn.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  // 菜单筛选
+  var chips=document.querySelectorAll('.chip');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#menuGrid .menu-card'));
+  var searchInput=document.getElementById('menuSearch');
+  var emptyTip=document.getElementById('emptyTip');
+  var currentCat='all';
+
+  function applyFilter(){
+    var q=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var catOk=(currentCat==='all')||card.dataset.cat===currentCat;
+      var nameOk=!q||card.dataset.name.toLowerCase().indexOf(q)>-1||card.textContent.toLowerCase().indexOf(q)>-1;
+      var show=catOk&&nameOk;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    emptyTip.style.display=visible?'none':'block';
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('active');});
+      c.classList.add('active');
+      currentCat=c.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+  document.getElementById('searchClear').addEventListener('click',function(){
+    searchInput.value='';
+    applyFilter();
+    searchInput.focus();
+  });
+
+  // 点赞
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var liked=btn.classList.toggle('liked');
+      var numEl=btn.querySelector('.num');
+      var n=parseInt(btn.dataset.count,10);
+      n=liked?n+1:n-1;
+      btn.dataset.count=n;
+      numEl.textContent=n;
+    });
+  });
+
+  // FAQ
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  // 咨询表单
+  var leadForm=document.getElementById('leadForm');
+  leadForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var name=document.getElementById('leadName').value.trim();
+    var phone=document.getElementById('leadPhone').value.trim();
+    if(!name){showToast('请先填写您的称呼');document.getElementById('leadName').focus();return;}
+    if(!/^\d{7,15}$/.test(phone.replace(/[\s-]/g,''))){showToast('请填写正确的联系电话');document.getElementById('leadPhone').focus();return;}
+    showToast('提交成功，我们会尽快与您联系');
+    leadForm.reset();
+    document.getElementById('leadNote').textContent='谢谢！您的咨询已收到，3 个工作日内答复。';
+  });
+})();
+</script>
+</body>
+                </html>
