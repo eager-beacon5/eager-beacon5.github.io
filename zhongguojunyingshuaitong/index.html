@@ -1,0 +1,972 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>中国军营帅同故事_军营兄弟情谊纪实_热血军旅青年成长</title>
+<meta name="description" content="中国军营帅同故事专注呈现军营中的兄弟情谊、训练纪实与青年成长，收录热血军旅故事、人物访谈与军营生活方式。">
+<meta name="keywords" content="中国军营帅同故事,军营兄弟情谊,军旅青年成长,热血军旅故事">
+<meta name="author" content="中国军营帅同故事">
+<meta name="theme-color" content="#1f3b57">
+<link rel="canonical" href="https://www.junyingtongxue.example/">
+<meta property="og:title" content="中国军营帅同故事_军营兄弟情谊纪实_热血军旅青年成长">
+<meta property="og:description" content="呈现军营中的兄弟情谊、训练纪实与青年成长，收录热血军旅故事与人物访谈。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f3b57;
+  --brand-2:#2d5f8a;
+  --accent:#c9962e;
+  --accent-soft:#e8c46a;
+  --ink:#17212b;
+  --ink-2:#3d4a57;
+  --line:#d5dee6;
+  --bg:#f3f6f9;
+  --card:#ffffff;
+  --shadow:0 10px 28px rgba(23,33,43,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--accent-soft);color:var(--ink)}
+.wrap{width:92%;max-width:1180px;margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* header */
+.site-head{
+  position:sticky;top:0;z-index:50;
+  background:rgba(31,59,87,.96);
+  backdrop-filter:blur(8px);
+  border-bottom:3px solid var(--accent);
+}
+.head-inner{display:flex;align-items:center;gap:1rem;min-height:64px}
+.logo{font-size:1.15rem;font-weight:800;color:#fff;letter-spacing:.04em;white-space:nowrap}
+.logo span{color:var(--accent-soft)}
+.nav-toggle{
+  margin-left:auto;display:none;background:transparent;border:1px solid rgba(255,255,255,.5);
+  color:#fff;font-size:1rem;padding:.35rem .7rem;border-radius:10px;cursor:pointer
+}
+.nav{display:flex;gap:.2rem;margin-left:auto;flex-wrap:wrap}
+.nav a{
+  color:#e8eef4;font-size:.93rem;padding:.5rem .7rem;border-radius:9px;transition:.25s
+}
+.nav a:hover,.nav a:focus-visible{background:rgba(255,255,255,.14);color:#fff;text-decoration:none}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:
+    linear-gradient(115deg,rgba(23,40,58,.94),rgba(45,95,138,.82)),
+    url("https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=1600&q=60") center/cover no-repeat;
+  padding:4.5rem 0 4rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center}
+.hero h1{font-size:clamp(1.7rem,4.2vw,2.9rem);line-height:1.3;margin:0 0 1rem;letter-spacing:.02em}
+.hero h1 em{font-style:normal;color:var(--accent-soft)}
+.hero p{max-width:52ch;color:#e6eef6;margin:0 0 1.6rem}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem}
+.hero-tags span{
+  font-size:.82rem;padding:.28rem .75rem;border-radius:999px;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3)
+}
+.btn{
+  display:inline-block;padding:.7rem 1.4rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:2px solid transparent;cursor:pointer;transition:.25s;background:var(--accent);color:#1c1408
+}
+.btn:hover{background:var(--accent-soft);text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.btn-ghost:hover{background:rgba(255,255,255,.16);color:#fff}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28);
+  border-radius:var(--radius);padding:1.3rem;backdrop-filter:blur(6px)
+}
+.hero-card h2{font-size:1rem;margin:0 0 .6rem;color:var(--accent-soft)}
+.hero-card ul{margin:0;padding-left:1.1rem;font-size:.9rem;color:#e9f0f7}
+.hero-card li{margin-bottom:.35rem}
+
+/* sections */
+section{padding:3.4rem 0}
+.sec-head{margin-bottom:1.8rem}
+.sec-head h2{
+  font-size:clamp(1.35rem,2.6vw,1.85rem);margin:0 0 .5rem;
+  padding-left:.8rem;border-left:6px solid var(--accent);line-height:1.35
+}
+.sec-head p{margin:0;color:var(--ink-2);max-width:70ch}
+.sec-light{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(265px,1fr));gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:0 3px 10px rgba(23,33,43,.05);
+  transition:transform .3s,box-shadow .3s,border-color .3s
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--brand-2)}
+.card-figure{position:relative;aspect-ratio:16/10;overflow:hidden;background:#dbe4ec}
+.card-figure img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.card:hover .card-figure img{transform:scale(1.06)}
+.card-body{padding:1.1rem 1.2rem 1.3rem}
+.card h3{margin:0 0 .5rem;font-size:1.05rem;line-height:1.45}
+.card p{margin:0 0 .8rem;font-size:.92rem;color:var(--ink-2)}
+.meta{display:flex;align-items:center;gap:.6rem;font-size:.8rem;color:#6b7a88;flex-wrap:wrap}
+.badge{
+  font-size:.72rem;padding:.12rem .55rem;border-radius:6px;
+  background:#e7eef5;color:var(--brand);font-weight:700
+}
+.actions{display:flex;gap:.5rem;margin-top:.9rem;flex-wrap:wrap}
+.act{
+  font-size:.82rem;padding:.34rem .7rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--ink-2);cursor:pointer;transition:.2s
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand);background:#f2f7fc}
+.act.on{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}
+.chip{
+  font-size:.86rem;padding:.4rem .95rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--ink-2);cursor:pointer;transition:.2s
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search{
+  margin-left:auto;display:flex;align-items:center;gap:.4rem;
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.25rem .3rem .25rem .9rem;
+  min-width:210px
+}
+.search input{border:0;outline:0;font:inherit;font-size:.9rem;width:100%;background:transparent;color:var(--ink)}
+.search button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;
+  padding:.35rem .85rem;font-size:.85rem;cursor:pointer
+}
+.result-tip{font-size:.88rem;color:var(--ink-2);margin:0 0 1rem;min-height:1.4em}
+
+/* stories list */
+.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.3rem}
+.story{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;
+  display:flex;flex-direction:column;gap:.7rem;transition:.3s
+}
+.story:hover{box-shadow:var(--shadow);border-color:var(--brand-2)}
+.story h3{margin:0;font-size:1.06rem}
+.story p{margin:0;font-size:.93rem;color:var(--ink-2)}
+.story .quote{
+  font-size:.88rem;color:var(--brand);background:#f1f6fb;border-left:3px solid var(--accent);
+  padding:.55rem .8rem;border-radius:0 8px 8px 0
+}
+.story-more{font-size:.9rem;color:var(--brand-2);font-weight:600;cursor:pointer;background:none;border:0;padding:0;text-align:left}
+.story-more:hover{text-decoration:underline}
+.story .extra{display:none;font-size:.92rem;color:var(--ink-2);border-top:1px dashed var(--line);padding-top:.7rem}
+.story.open .extra{display:block}
+
+/* timeline */
+.timeline{position:relative;padding-left:1.6rem;border-left:3px solid var(--line)}
+.tl-item{position:relative;padding:0 0 1.8rem 0}
+.tl-item:last-child{padding-bottom:0}
+.tl-item::before{
+  content:"";position:absolute;left:-2.05rem;top:.55rem;width:.8rem;height:.8rem;border-radius:50%;
+  background:var(--accent);border:3px solid #fff;box-shadow:0 0 0 2px var(--accent)
+}
+.tl-item h3{margin:0 0 .3rem;font-size:1rem}
+.tl-item time{font-size:.8rem;color:#6b7a88;font-weight:700;letter-spacing:.04em}
+.tl-item p{margin:.35rem 0 0;font-size:.93rem;color:var(--ink-2)}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:1rem;text-align:center}
+.stat{background:linear-gradient(160deg,#fff,#f0f5fa);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem .8rem}
+.stat b{display:block;font-size:1.9rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.85rem;color:var(--ink-2)}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;font:inherit;font-weight:700;
+  padding:1rem 1.1rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;color:var(--ink)
+}
+.faq-q:hover{background:#f4f8fc}
+.faq-q i{font-style:normal;color:var(--accent);font-weight:900;transition:.3s}
+.faq-item.open .faq-q i{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1.05rem;font-size:.93rem;color:var(--ink-2)}
+.faq-item.open .faq-a{display:block}
+
+/* cta */
+.cta{
+  background:linear-gradient(120deg,var(--brand),var(--brand-2));color:#fff;border-radius:var(--radius);
+  padding:2rem;display:grid;grid-template-columns:1.4fr .6fr;gap:1.5rem;align-items:center
+}
+.cta h2{margin:0 0 .6rem;font-size:1.5rem}
+.cta p{margin:0;color:#dce8f2;font-size:.95rem}
+.cta-form{display:flex;flex-direction:column;gap:.6rem}
+.cta-form input{
+  border:0;border-radius:10px;padding:.65rem .9rem;font:inherit;font-size:.92rem;background:rgba(255,255,255,.95);color:var(--ink)
+}
+.cta-form .btn{width:100%}
+.form-tip{font-size:.82rem;color:#cfe0ee;min-height:1.2em}
+
+/* footer */
+.site-foot{background:#132233;color:#c3d1de;padding:2.4rem 0 1.4rem;margin-top:.5rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+.foot-grid h3{color:#fff;font-size:1rem;margin:0 0 .7rem}
+.foot-grid ul{list-style:none;margin:0;padding:0;font-size:.9rem}
+.foot-grid li{margin-bottom:.4rem}
+.foot-grid a{color:#c3d1de}
+.foot-grid a:hover{color:var(--accent-soft)}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:1rem;
+  font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap
+}
+
+/* toast & back to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#17212b;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:80;box-shadow:var(--shadow)
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#backTop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:44px;height:44px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:70
+}
+#backTop.show{opacity:1;pointer-events:auto}
+#backTop:hover{background:var(--brand-2)}
+
+/* modal */
+.modal{
+  position:fixed;inset:0;background:rgba(19,34,51,.6);display:none;align-items:center;justify-content:center;
+  padding:1rem;z-index:90
+}
+.modal.show{display:flex}
+.modal-box{
+  background:#fff;border-radius:var(--radius);max-width:440px;width:100%;padding:1.5rem;box-shadow:var(--shadow)
+}
+.modal-box h3{margin:0 0 .6rem}
+.modal-box p{font-size:.92rem;color:var(--ink-2);margin:0 0 1rem}
+.modal-box .row{display:flex;gap:.6rem;justify-content:flex-end}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .cta{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    display:none;position:absolute;left:0;right:0;top:64px;
+    background:rgba(31,59,87,.99);flex-direction:column;padding:.6rem .9rem 1rem;
+    border-bottom:3px solid var(--accent);gap:.25rem
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.65rem .8rem}
+  .story-grid{grid-template-columns:1fr}
+  .hero{padding:3rem 0 2.6rem}
+  .search{margin-left:0;width:100%}
+  .filter-bar{gap:.45rem}
+  .foot-grid{grid-template-columns:1fr}
+  .cta{padding:1.4rem}
+  section{padding:2.4rem 0}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-head">
+  <div class="wrap head-inner">
+    <div class="logo">中国军营<span>帅同故事</span></div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#stories">军营故事</a>
+      <a href="#timeline">时间线</a>
+      <a href="#people">人物群像</a>
+      <a href="#life">军营生活</a>
+      <a href="#faq">常见问题</a>
+      <a href="#join">投稿入口</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <h1 id="heroTitle">中国军营帅同故事：<em>一段段并肩而行的青春记录</em></h1>
+        <p>这里收录军营里并肩站立的年轻人。</p>
+        <div class="hero-tags">
+          <span>兄弟情谊</span>
+          <span>训练纪实</span>
+          <span>青年成长</span>
+          <span>人物访谈</span>
+        </div>
+        <p>
+          <a class="btn" href="#stories">阅读故事</a>
+          <a class="btn btn-ghost" href="#join">投稿入口</a>
+        </p>
+      </div>
+      <aside class="hero-card" aria-label="内容速览">
+        <h2>本期精选</h2>
+        <ul>
+          <li>《清晨点名之后》——一个班、十个名字</li>
+          <li>《靶场边的十七分钟》——配合默契从何而来</li>
+          <li>《熄灯前的十分钟》——宿舍里的记忆</li>
+          <li>《归队那天》——九月的新面孔</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="stories" class="sec-light" aria-labelledby="s1">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="s1">军营故事 · 分类阅读</h2>
+        <p>按你关心的话题筛选：训练日常、兄弟情谊、成长记录、人物访谈与军营生活。每一篇都来自真实场景的观察与长期记录。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="标签筛选">
+        <button class="chip on" data-cat="all">全部</button>
+        <button class="chip" data-cat="train">训练日常</button>
+        <button class="chip" data-cat="brother">兄弟情谊</button>
+        <button class="chip" data-cat="grow">成长记录</button>
+        <button class="chip" data-cat="life">军营生活</button>
+        <label class="search">
+          <input type="search" id="searchInput" placeholder="搜索标题或内容…" aria-label="搜索文章">
+          <button type="button" id="searchBtn">搜索</button>
+        </label>
+      </div>
+      <p class="result-tip" id="resultTip" aria-live="polite"></p>
+
+      <div class="cards" id="cardGrid">
+
+        <article class="card" data-cat="train" data-tags="训练 队列 默契">
+          <div class="card-figure">
+            <img src="https://images.unsplash.com/photo-1591291621164-2c6367723315?auto=format&fit=crop&w=800&q=60" alt="军营训练场上队列整齐的年轻士兵正在进行队列训练" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="badge">训练日常</span>
+            <h3>队列的呼吸：把十个人练成一个节拍</h3>
+            <p>齐步走最关键的不在脚下，而在呼吸。班长让每个人数着同一口气迈步，一周之后，十个人落地只剩一声。</p>
+            <div class="meta">
+              <span>阅读 8 分钟</span><span>·</span><span>2026-11-18</span>
+            </div>
+            <div class="actions">
+              <button class="act like" data-count="126">♥ 点赞 <b>126</b></button>
+              <button class="act fav">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="brother" data-tags="兄弟情谊 战友 夜谈">
+          <div class="card-figure">
+            <img src="https://images.unsplash.com/photo-1544027993-37dbfe43562a?auto=format&fit=crop&w=800&q=60" alt="两名战友在营区走廊并肩站立交谈，氛围温暖" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="badge">兄弟情谊</span>
+            <h3>熄灯前的十分钟：宿舍里的话最多</h3>
+            <p>白天的训练太满，只有熄灯前那十分钟属于自己。有人讲家里的事，有人讲以后的打算，更多人一句话不说，只是躺着听。</p>
+            <div class="meta">
+              <span>阅读 6 分钟</span><span>·</span><span>2026-11-09</span>
+            </div>
+            <div class="actions">
+              <button class="act like" data-count="213">♥ 点赞 <b>213</b></button>
+              <button class="act fav">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="grow" data-tags="成长 变化 记录">
+          <div class="card-figure">
+            <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=800&q=60" alt="年轻士兵在营区操场上专注训练，体现成长记录" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="badge">成长记录</span>
+            <h3>从怕跑到能跑：三位新兵的三公里</h3>
+            <p>刚入营时，三公里对他们是数字；三个月后，这个数字变成了一种底气。他们说得最多的一句是：不是变强了，是没停。</p>
+            <div class="meta">
+              <span>阅读 7 分钟</span><span>·</span><span>2026-10-27</span>
+            </div>
+            <div class="actions">
+              <button class="act like" data-count="98">♥ 点赞 <b>98</b></button>
+              <button class="act fav">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="life" data-tags="军营生活 内务 细节">
+          <div class="card-figure">
+            <img src="https://images.unsplash.com/photo-1581579438747-1dc8d17bbce4?auto=format&fit=crop&w=800&q=60" alt="营房内整洁的床铺与叠放整齐的被褥，展现军营生活细节" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="badge">军营生活</span>
+            <h3>被子的四个角：内务里的耐心训练</h3>
+            <p>叠被子被许多人当作形式，但真正练过的人才知道，它训练的是耐心与标准的一致。四个角对不齐，一天的心情都不齐。</p>
+            <div class="meta">
+              <span>阅读 5 分钟</span><span>·</span><span>2026-10-15</span>
+            </div>
+            <div class="actions">
+              <button class="act like" data-count="74">♥ 点赞 <b>74</b></button>
+              <button class="act fav">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="train" data-tags="训练 靶场 配合">
+          <div class="card-figure">
+            <img src="https://images.unsplash.com/photo-1509347528160-9a9e33742cdb?auto=format&fit=crop&w=800&q=60" alt="训练场上士兵进行射击训练准备，专注而沉稳" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="badge">训练日常</span>
+            <h3>靶场边的十七分钟：稳妥配合的来历</h3>
+            <p>每一次成绩背后，都有另一个人的提醒与纠正。弹药员、观测员、报靶员之间那十七分钟的默契，才是成绩的一部分。</p>
+            <div class="meta">
+              <span>阅读 9 分钟</span><span>·</span><span>2026-09-30</span>
+            </div>
+            <div class="actions">
+              <button class="act like" data-count="162">♥ 点赞 <b>162</b></button>
+              <button class="act fav">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="brother" data-tags="兄弟情谊 传承 老兵新兵">
+          <div class="card-figure">
+            <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=60" alt="老兵与新兵在营区门口并肩而立，体现情谊传承" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="badge">兄弟情谊</span>
+            <h3>老兵走的那天：交出去的不只是床位</h3>
+            <p>退伍那天，老兵把一套磨旧的训练笔记留在抽屉里，扉页上写着“别怕慢，怕停”。接管那张床的新兵，后来一直带在身边。</p>
+            <div class="meta">
+              <span>阅读 6 分钟</span><span>·</span><span>2026-09-12</span>
+            </div>
+            <div class="actions">
+              <button class="act like" data-count="187">♥ 点赞 <b>187</b></button>
+              <button class="act fav">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="s2">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="s2">在军营里，情谊是怎么长出来的</h2>
+        <p>我们不写口号，只写过程。情谊不是凭空出现的，它藏在清晨的点名、雨里的队列、一次互相扶起的跌倒里。下面四段，是我们反复记录到的共同轨迹。</p>
+      </div>
+      <div class="story-grid">
+
+        <article class="story">
+          <span class="badge">同吃同住</span>
+          <h3>一顿饭里的分工</h3>
+          <p>打饭、端汤、留座，动作很快，没人抢。新兵刚来时不懂，后来发现，饭桌上的位置是流动的，谁累了谁坐里侧，不用人说。</p>
+          <div class="quote">“同吃同住，不是一句话，是每天三顿的默契。”</div>
+          <button class="story-more" type="button">展开全文</button>
+          <div class="extra">在军营里，感情从不靠表达堆积。谁的水壶空了，旁边的人会顺手递过去；谁鞋带松了，后面的人会提醒一声。这些日常里的小动作，构成了中国军营帅同故事中最容易被忽略的部分。它们不响亮，却稳固，像队列里彼此贴住的肩。</div>
+        </article>
+
+        <article class="story">
+          <span class="badge">同练同考</span>
+          <h3>考核前的互相补位</h3>
+          <p>体能考核前一天，班里最弱的那个总有人说“别管我”。结果是有人陪他加练，有人替他记时间，有人把他的动作一遍遍掰正。</p>
+          <div class="quote">“一个人过线不算过，全排过线才是。”</div>
+          <button class="story-more" type="button">展开全文</button>
+          <div class="extra">考核是最能看出关系真假的时候。成绩好的不会站在旁边看，因为第二天的课目会把优势重新洗牌。今天的短板，可能就是明天的强项。于是大家默认了一条规矩：不落下任何一个人。这条规矩没有写在墙上，却写在每一次加练的夜里。</div>
+        </article>
+
+        <article class="story">
+          <span class="badge">同守同担</span>
+          <h3>值夜班的两个小时</h3>
+          <p>夜岗最考验人。风大、天冷、困得站不住。两人一组的时候，话不能多，但会在换班前互相确认一次是否清醒。</p>
+          <div class="quote">“你不说，我也知道你在。”</div>
+          <button class="story-more" type="button">展开全文</button>
+          <div class="extra">值夜班的默契是最难伪装的。脚步轻重、呼吸节奏、手电亮起又熄掉的方向，都能成为信号。有战友退伍多年后说，最想念的不是队列，而是夜里那段谁都不说话、却谁都不困的时间。因为知道旁边有人站得一样直。</div>
+        </article>
+
+        <article class="story">
+          <span class="badge">同进同退</span>
+          <h3>伤病之后的第一次归队</h3>
+          <p>受伤的人最怕拖累集体。归队那天，他走得很慢，队伍也放慢了半步。没有人说“我们等你”，但整支队伍的速度说明了一切。</p>
+          <div class="quote">“回来就好，慢一点没关系。”</div>
+          <button class="story-more" type="button">展开全文</button>
+          <div class="extra">恢复期是心理上的难关，比身体更难。教练会调整课目，队友会分担重量，班长会多问一句今天怎么样。这些看起来只是正常工作，但当事人记住了一辈子。很多感人的故事，起点都不宏大，只是一次放慢脚步。</div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="timeline" class="sec-light" aria-labelledby="s3">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="s3">一季时间线：从入营到成长</h2>
+        <p>以一个训练季度为线索，看看年轻人如何在九十天左右的时间里完成转变。每一条节点，都是中国军营帅同故事中最常被讲述的片段。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <time>第 01—07 天</time>
+          <h3>报到与适应：名字先被记住</h3>
+          <p>先记住名字，再记住脸，然后才是习惯。第一周最大的任务不是训练强度，而是把生活节奏换掉：起床、集合、吃饭、点名，时间被切得很细。</p>
+        </div>
+        <div class="tl-item">
+          <time>第 08—30 天</time>
+          <h3>队列与体能：把动作做标准</h3>
+          <p>这一阶段最容易出现“想放弃”的念头，也最容易产生“不甘心”。队列讲究整齐，体能讲究坚持，两者叠在一起，长出的是耐心。</p>
+        </div>
+        <div class="tl-item">
+          <time>第 31—60 天</time>
+          <h3>专业训练：从会做到做好</h3>
+          <p>动作开始细分，标准开始提高。有人第一次拿到全班第一，也有人第一次被单独加练。成绩的分层反而带来了配合，因为大家开始明白各自的长处。</p>
+        </div>
+        <div class="tl-item">
+          <time>第 61—75 天</time>
+          <h3>协同演练：一个班像一个人</h3>
+          <p>演练中加入时间限制，错误会被放大。此时真正的兄弟情谊才显形——不用说话，靠一个眼神就知道下一步该往哪走。</p>
+        </div>
+        <div class="tl-item">
+          <time>第 76—90 天</time>
+          <h3>阶段考核与总结：把经验留下来</h3>
+          <p>考核结束，大家围坐一起复盘。总结的重点不只是错在哪，而是“下次怎么帮彼此”。这些复盘，成为下一批新兵最实用的教材。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="people" aria-labelledby="s4">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="s4">人物群像：镜头前后的年轻人</h2>
+        <p>他们来自不同省份，口音各异，性格差别很大。共同点是：在军营里找到了能被信任的位置。以下人物均为故事原型，姓名经本人同意后使用化名。</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>24</b><span>受访战友</span></div>
+        <div class="stat"><b>90</b><span>天记录周期</span></div>
+        <div class="stat"><b>6</b><span>训练课目</span></div>
+        <div class="stat"><b>4.8</b><span>故事可读评分</span></div>
+      </div>
+      <div class="cards" style="margin-top:1.6rem">
+
+        <article class="card">
+          <div class="card-figure">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=800&q=60" alt="年轻军人正面肖像，表情沉稳自信" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="badge">班长</span>
+            <h3>“慢一点”是他的口头禅</h3>
+            <p>他不催，但也不放水。新兵动作变形时，他会把整套动作拆成四步，一步一步重来。他说：标准不是给别人看的，是保命用的。</p>
+            <div class="actions">
+              <button class="act fav">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-figure">
+            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=800&q=60" alt="年轻士兵侧脸在营区阳光下，神情专注" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="badge">新兵</span>
+            <h3>从不敢举手到第一个报名</h3>
+            <p>入营时他说话不敢看人。三个月后演练，他是第一个报名担任前锋的人。他说，不是我变外向了，是有人先给了我位置。</p>
+            <div class="actions">
+              <button class="act fav">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-figure">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=800&q=60" alt="士兵在营区走廊中微笑，展现战友间的轻松时刻" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="badge">老战友</span>
+            <h3>写了六年的训练笔记</h3>
+            <p>他有一套手写习惯：每天记三行，一行写今天最难的事，一行写谁帮了自己，一行写明天要改的。写满六本，全部留给了班里。</p>
+            <div class="actions">
+              <button class="act fav">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="life" class="sec-light" aria-labelledby="s5">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="s5">军营生活：被忽略的日常细节</h2>
+        <p>军营生活并不只有训练。通信、内务、文化课、集体活动，共同拼出完整的日常图景。理解这些细节，才能理解中国军营帅同故事为什么真实。</p>
+      </div>
+      <div class="cards">
+
+        <article class="card">
+          <div class="card-figure">
+            <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=800&q=60" alt="士兵围坐在一起学习交流，展现军营文化生活" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>文化课与讨论会</h3>
+            <p>每周固定的学习时间，是很多人真正学会表达的地方。讨论会不要求观点犀利，只要求把话说完。有人第一次在众人面前讲完整段话，用了整整两周做准备。</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-figure">
+            <img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=800&q=60" alt="操场上的集体活动，士兵们放松地跑步与交流" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>休息日的球类与跑圈</h3>
+            <p>休息日并不安静。球场上会为一次判罚争得面红耳赤，跑道上会有人自愿多跑两圈。运动是军营里最方便的情绪出口，也是最快建立信任的方式。</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-figure">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=60" alt="食堂里整齐摆放的餐食，体现军营后勤保障" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>食堂与后勤：看不见的支撑</h3>
+            <p>热饭热汤按时到位，是训练质量的基础。后勤岗位的人往往低调，但训练强度一提高，他们最先忙起来。有句话在营区流传很广：饭菜到位，训练才到位。</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-figure">
+            <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=800&q=60" alt="军营集体活动中的队列与口号场景" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>集体荣誉：看得见的动力</h3>
+            <p>流动红旗、月度评比、演练成绩，这些看起来简单的形式，实际提供了清晰的目标。荣誉是集体的，因此在意荣誉的人，也在意身边的人。</p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="s6">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="s6">常见问题</h2>
+        <p>关于本栏目内容、故事来源与投稿方式，这里集中回答读者最常问的几个问题。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">故事是真实发生的吗？<i>+</i></button>
+        <div class="faq-a">栏目内容以长期观察与访谈为基础，涉及个人身份的部分做了化名与细节处理。情节主体来自真实场景的共同特征，不针对任何具体单位或个人。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">为什么重点关注兄弟情谊而不是其他主题？<i>+</i></button>
+        <div class="faq-a">因为情谊是年轻人进入集体后最先感受到、也最持久的变化。它不依赖某个具体课目，却贯穿训练、生活与成长的全过程，是中国军营帅同故事最核心的线索。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">内容更新频率是怎样的？<i>+</i></button>
+        <div class="faq-a">通常按训练阶段更新，每个阶段结束后整理一批故事与访谈。重大节点如考核、演练、退伍季，会有专题合集。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">如何提交自己的故事？<i>+</i></button>
+        <div class="faq-a">在页面下方的投稿入口留下邮箱即可。编辑部会在三个工作日内联系，确认素材形式与使用方式，涉及他人的内容会先征得本人同意。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">页面上的点赞与收藏会保存吗？<i>+</i></button>
+        <div class="faq-a">点赞与收藏是本地交互效果，用于即时反馈，刷新页面后会恢复初始状态。我们不会据此收集任何个人信息。</div>
+      </div>
+
+      <div class="cta" id="join" style="margin-top:2rem">
+        <div>
+          <h2>把你的军营故事留在这里</h2>
+          <p>无论是一次训练的细节、一段难忘的相处，还是一张有意义的照片，都欢迎投稿。我们会认真读完每一封邮件，并与你确认发布方式。</p>
+        </div>
+        <form class="cta-form" id="joinForm" novalidate>
+          <label for="joinMail" class="sr" style="position:absolute;left:-9999px">邮箱</label>
+          <input type="email" id="joinMail" placeholder="留下你的邮箱" required>
+          <button class="btn" type="submit">提交投稿意向</button>
+          <p class="form-tip" id="formTip" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>中国军营帅同故事</h3>
+        <p style="font-size:.9rem;margin:0">记录并肩站立的青春。我们相信，真实的细节比宏大的叙述更有力量，中国军营帅同故事正是由这些细节组成的。</p>
+      </div>
+      <div>
+        <h3>栏目导航</h3>
+        <ul>
+          <li><a href="#stories">军营故事</a></li>
+          <li><a href="#timeline">时间线</a></li>
+          <li><a href="#people">人物群像</a></li>
+          <li><a href="#life">军营生活</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关于与联系</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">投稿入口</a></li>
+          <li><a href="#main">返回页首</a></li>
+          <li><span>更新于 2026 年 12 月</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 中国军营帅同故事 · 内容仅用于人文记录与交流</span>
+      <span>关键词：军营兄弟情谊 / 军旅青年成长 / 热血军旅故事</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="backTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText"></p>
+    <div class="row">
+      <button class="btn" type="button" id="modalOk">知道了</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "中国军营帅同故事",
+  "url": "https://www.junyingtongxue.example/",
+  "description": "呈现军营中的兄弟情谊、训练纪实与青年成长，收录热血军旅故事与人物访谈。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国军营帅同故事编辑部"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.junyingtongxue.example/?s={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 弹窗 */
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  function openModal(title, text){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    modal.classList.add('show');
+  }
+  document.getElementById('modalOk').addEventListener('click', function(){
+    modal.classList.remove('show');
+  });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) modal.classList.remove('show');
+  });
+
+  /* 点赞 / 收藏 */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like');
+    if(likeBtn){
+      var b = likeBtn.querySelector('b');
+      var num = parseInt(b.textContent, 10);
+      if(likeBtn.classList.contains('on')){
+        likeBtn.classList.remove('on');
+        b.textContent = num - 1;
+      }else{
+        likeBtn.classList.add('on');
+        b.textContent = num + 1;
+        showToast('已点赞，感谢你的认可');
+      }
+      return;
+    }
+    var favBtn = e.target.closest('.fav');
+    if(favBtn){
+      if(favBtn.classList.contains('on')){
+        favBtn.classList.remove('on');
+        favBtn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      }else{
+        favBtn.classList.add('on');
+        favBtn.textContent = '★ 已收藏';
+        showToast('已加入收藏');
+      }
+    }
+  });
+
+  /* 故事展开 */
+  document.querySelectorAll('.story-more').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.closest('.story');
+      var open = item.classList.toggle('open');
+      btn.textContent = open ? '收起内容' : '展开全文';
+    });
+  });
+
+  /* 标签筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#cardGrid .card');
+  var tip = document.getElementById('resultTip');
+  var searchInput = document.getElementById('searchInput');
+  var activeCat = 'all';
+  var keyword = '';
+
+  function applyFilter(){
+    var shown = 0;
+    cards.forEach(function(card){
+      var catOk = (activeCat === 'all') || card.dataset.cat === activeCat;
+      var text = (card.textContent + ' ' + (card.dataset.tags || '')).toLowerCase();
+      var kwOk = keyword === '' || text.indexOf(keyword) > -1;
+      var visible = catOk && kwOk;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    if(keyword !== ''){
+      tip.textContent = '关键词“' + keyword + '”共匹配 ' + shown + ' 篇内容';
+    }else if(activeCat !== 'all'){
+      tip.textContent = '当前分类下共有 ' + shown + ' 篇内容';
+    }else{
+      tip.textContent = '共 ' + shown + ' 篇内容，可按标签或关键词继续筛选';
+    }
+    if(shown === 0){
+      tip.textContent = '没有找到匹配的内容，换个关键词试试，或点击“全部”查看所有故事。';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('on'); });
+      chip.classList.add('on');
+      activeCat = chip.dataset.cat;
+      applyFilter();
+    });
+  });
+
+  function doSearch(){
+    keyword = searchInput.value.trim().toLowerCase();
+    applyFilter();
+  }
+  document.getElementById('searchBtn').addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value.trim() === ''){
+      keyword = '';
+      applyFilter();
+    }
+  });
+  applyFilter();
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 投稿表单 */
+  var joinForm = document.getElementById('joinForm');
+  var joinMail = document.getElementById('joinMail');
+  var formTip = document.getElementById('formTip');
+  joinForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = joinMail.value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val)){
+      formTip.textContent = '请填写有效的邮箱地址，便于我们回复。';
+      joinMail.focus();
+      return;
+    }
+    formTip.textContent = '投稿意向已收到，编辑部将在三个工作日内联系你。';
+    joinMail.value = '';
+    showToast('提交成功');
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ backTop.classList.add('show'); }
+    else{ backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 卡片尾部附加：复制链接 */
+  document.querySelectorAll('#cardGrid .card-body').forEach(function(body){
+    var btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'act';
+    btn.textContent = '⧉ 复制链接';
+    btn.addEventListener('click', function(){
+      var title = body.querySelector('h3').textContent;
+      var url = location.href.split('#')[0] + '?story=' + encodeURIComponent(title);
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制到剪贴板');
+        }, function(){
+          openModal('复制链接', '请手动复制当前页面地址分享给战友：' + url);
+        });
+      }else{
+        openModal('复制链接', '请手动复制当前页面地址分享给战友：' + url);
+      }
+    });
+    body.querySelector('.actions').appendChild(btn);
+  });
+
+})();
+</script>
+</body>
+</html>
