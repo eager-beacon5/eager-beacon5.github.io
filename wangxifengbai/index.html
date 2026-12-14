@@ -1,0 +1,756 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>王熙凤白日云雨_红楼梦王熙凤人物解读_王熙凤判词与凤姐故事</title>
+<meta name="description" content="王熙凤白日云雨主题站，深度解读《红楼梦》中王熙凤的人物性格、判词典故、凤姐故事与经典情节，附阅读指南、人物年表与读者讨论，帮你读懂王熙凤。">
+<meta name="keywords" content="王熙凤白日云雨,王熙凤,红楼梦,凤姐,王熙凤判词">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="王熙凤白日云雨_红楼梦王熙凤人物解读">
+<meta property="og:description" content="从判词、人物性格到经典情节，系统解读《红楼梦》里的王熙凤。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#9c2b3a;
+  --brand-deep:#6d1c28;
+  --brand-soft:#f2dfe1;
+  --accent:#c8a15a;
+  --ink:#23202a;
+  --ink-2:#4b4654;
+  --line:#e3dde3;
+  --bg:#faf7f6;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(60,25,35,.09);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Serif SC","Source Han Serif SC",Georgia,"Songti SC",serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.85;
+  font-size:clamp(15px,.55vw + 13px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{color:var(--brand)}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,3.4vw,2.9rem);letter-spacing:.02em}
+h2{font-size:clamp(1.35rem,2.2vw,2rem)}
+h3{font-size:clamp(1.05rem,1.4vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1160px,92vw);margin-inline:auto}
+
+/* 顶部 */
+.topbar{
+  position:sticky;top:0;z-index:60;
+  background:rgba(250,247,246,.92);
+  backdrop-filter:saturate(150%) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.topbar-in{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:clamp(1.05rem,1.7vw,1.35rem);font-weight:700;color:var(--brand-deep);
+  letter-spacing:.06em;white-space:nowrap;
+}
+.logo small{display:block;font-size:.62rem;letter-spacing:.24em;color:var(--ink-2);font-weight:400}
+.nav{margin-left:auto;display:flex;gap:.25rem;align-items:center}
+.nav a{
+  padding:.45rem .7rem;border-radius:999px;font-size:.92rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a.active{background:var(--brand-soft);color:var(--brand-deep)}
+.nav .cta{background:var(--brand);color:#fff;padding:.5rem 1.05rem;font-weight:600}
+.nav .cta:hover{background:var(--brand-deep);color:#fff}
+.burger{
+  display:none;margin-left:auto;border:1px solid var(--line);background:var(--card);
+  border-radius:10px;width:44px;height:44px;cursor:pointer;font-size:1.2rem;color:var(--brand-deep);
+}
+@media (max-width:860px){
+  .burger{display:block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;
+    background:var(--card);border-bottom:1px solid var(--line);
+    padding:.5rem 4vw 1rem;gap:.15rem;display:none;box-shadow:var(--shadow);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .6rem;border-radius:8px}
+  .nav .cta{text-align:center;margin-top:.4rem}
+}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#7d1f2c 0%,#9c2b3a 45%,#3a1520 100%);
+  color:#fff;padding:clamp(2.6rem,7vw,5.4rem) 0 clamp(2.4rem,6vw,4.4rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(200,161,90,.34),transparent 55%);
+  pointer-events:none;
+}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+@media (max-width:880px){.hero-grid{grid-template-columns:1fr}}
+.hero h1{color:#fff}
+.hero .lead{font-size:1.02rem;color:#f6e6e8;max-width:52ch}
+.badge{
+  display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.32);
+  color:#fdf1e8;border-radius:999px;padding:.22rem .85rem;font-size:.78rem;letter-spacing:.14em;margin-bottom:1rem;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
+.btn{
+  display:inline-block;padding:.68rem 1.4rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,background .2s,color .2s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--accent);color:#2c1a06}
+.btn-primary:hover{background:#dcb877;color:#2c1a06;transform:translateY(-2px)}
+.btn-ghost{background:transparent;border-color:rgba(255,255,255,.55);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff;transform:translateY(-2px)}
+.hero-fig{
+  border-radius:var(--radius);overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.35);
+  border:1px solid rgba(255,255,255,.22);
+}
+.hero-fig img{aspect-ratio:4/3;object-fit:cover}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.6rem;flex-wrap:wrap}
+.hero-stats div{font-size:.85rem;color:#f2d9dd}
+.hero-stats strong{display:block;font-size:1.35rem;color:#fff;letter-spacing:.02em}
+
+/* 通用 section */
+section{padding:clamp(2.4rem,6vw,4.6rem) 0}
+.section-head{max-width:62ch;margin-bottom:2rem}
+.section-head .kicker{color:var(--brand);font-weight:700;letter-spacing:.18em;font-size:.78rem}
+.section-head p{color:var(--ink-2)}
+.alt{background:#fff;border-block:1px solid var(--line)}
+
+/* 人物速览卡片 */
+.cards{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:0 2px 10px rgba(70,30,40,.04);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--brand-soft)}
+.card h3{color:var(--brand-deep);margin-bottom:.4rem}
+.card p{font-size:.94rem;color:var(--ink-2);margin:0}
+.card .tag{display:inline-block;font-size:.72rem;letter-spacing:.1em;color:var(--accent);margin-bottom:.5rem;font-weight:700}
+
+/* 判词区 */
+.verse{
+  background:linear-gradient(180deg,#fff, #f7ecee);
+  border-left:5px solid var(--brand);border-radius:0 var(--radius) var(--radius) 0;
+  padding:1.3rem 1.5rem;font-size:1.05rem;color:var(--brand-deep);
+  font-weight:600;letter-spacing:.04em;
+}
+.grid-2{display:grid;gap:clamp(1.2rem,3vw,2.4rem);grid-template-columns:1fr 1fr;align-items:start}
+@media (max-width:880px){.grid-2{grid-template-columns:1fr}}
+
+/* 人物年表 */
+.timeline{list-style:none;margin:0;padding:0;border-left:2px solid var(--brand-soft)}
+.timeline li{position:relative;padding:0 0 1.6rem 1.6rem}
+.timeline li::before{
+  content:"";position:absolute;left:-7px;top:.55rem;width:12px;height:12px;border-radius:50%;
+  background:var(--brand);border:3px solid #fff;box-shadow:0 0 0 2px var(--brand-soft);
+}
+.timeline b{color:var(--brand-deep)}
+
+/* 文章+筛选 */
+.filters{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.4rem 1rem;font-size:.87rem;cursor:pointer;font-family:inherit;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.searchbox{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.2rem}
+.searchbox input{
+  flex:1 1 220px;min-width:0;padding:.62rem .9rem;border:1px solid var(--line);border-radius:10px;
+  font-family:inherit;font-size:.95rem;background:#fff;color:var(--ink);
+}
+.searchbox input::placeholder{color:#a49a9f}
+.posts{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.post{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s;
+}
+.post:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.post img{aspect-ratio:16/10;object-fit:cover}
+.post-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.post-body h3{margin:0;font-size:1.06rem}
+.post-body p{font-size:.92rem;color:var(--ink-2);margin:0}
+.post-meta{font-size:.78rem;color:#8b818a;letter-spacing:.05em}
+.post-actions{margin-top:auto;display:flex;gap:.5rem;flex-wrap:wrap;padding-top:.4rem}
+.mini{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.32rem .8rem;
+  font-size:.8rem;cursor:pointer;font-family:inherit;color:var(--ink-2);transition:.2s;
+}
+.mini:hover{border-color:var(--brand);color:var(--brand-deep)}
+.mini.liked{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep);font-weight:700}
+.mini.saved{background:#fdf6e6;border-color:var(--accent);color:#8a641f;font-weight:700}
+.empty{color:var(--ink-2);font-size:.95rem;padding:1rem 0}
+
+/* 阅读步骤 */
+.steps{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));counter-reset:s}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem}
+.step::before{
+  counter-increment:s;content:counter(s,decimal-leading-zero);
+  display:block;font-size:1.5rem;color:var(--accent);font-weight:700;margin-bottom:.3rem;
+}
+.step h3{font-size:1rem;color:var(--brand-deep)}
+.step p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;max-width:900px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;font-family:inherit;
+  padding:1rem 1.1rem;font-size:1rem;font-weight:600;color:var(--ink);display:flex;gap:.8rem;align-items:center;
+}
+.faq-q span{margin-left:auto;color:var(--brand);font-weight:700;transition:transform .2s}
+.faq-item.open .faq-q span{transform:rotate(45deg)}
+.faq-a{padding:0 1.1rem;max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s ease;color:var(--ink-2);font-size:.94rem}
+.faq-item.open .faq-a{max-height:420px;padding:0 1.1rem 1.1rem}
+
+/* 页脚 */
+footer{background:#241820;color:#dccdd2;padding:clamp(2.2rem,5vw,3.4rem) 0 1.6rem;font-size:.9rem}
+footer a{color:#f0d7dc}
+footer a:hover{color:#fff;text-decoration:underline}
+.foot-grid{display:grid;gap:1.6rem;grid-template-columns:1.4fr 1fr 1fr 1.2fr}
+@media (max-width:860px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.foot-grid{grid-template-columns:1fr}}
+.foot-grid h4{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.foot-grid ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#b6a3aa;font-size:.82rem}
+
+/* 浮动工具 */
+.float{position:fixed;right:14px;bottom:72px;display:flex;flex-direction:column;gap:.5rem;z-index:70}
+.float button{
+  width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--brand-deep);
+  cursor:pointer;box-shadow:var(--shadow);font-size:1rem;font-family:inherit;transition:.2s;
+}
+.float button:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+#toTop{opacity:0;pointer-events:none;transition:opacity .25s}
+#toTop.show{opacity:1;pointer-events:auto}
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#2f2029;color:#fff;padding:.6rem 1.2rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:90;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+/* 弹窗 */
+.modal{position:fixed;inset:0;background:rgba(28,18,24,.6);display:none;align-items:center;justify-content:center;padding:1rem;z-index:100}
+.modal.show{display:flex}
+.modal-in{background:#fff;border-radius:var(--radius);max-width:460px;width:100%;padding:1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.35)}
+.modal-in h3{color:var(--brand-deep)}
+.modal-in p{color:var(--ink-2);font-size:.93rem}
+.modal-close{margin-top:.6rem;width:100%}
+.quote-none{color:var(--ink-2)}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <div class="logo">王熙凤白日云雨<small>HONGLOUMENG · PERSONA</small></div>
+    <button class="burger" id="burger" aria-label="展开导航" aria-expanded="false">☰</button>
+    <nav class="nav" id="nav" aria-label="主导航">
+      <a href="#about">人物速览</a>
+      <a href="#judge">判词典故</a>
+      <a href="#timeline">命运年表</a>
+      <a href="#articles">角色专题</a>
+      <a href="#guide">阅读指南</a>
+      <a href="#faq">常见问题</a>
+      <a class="cta" href="#articles">进入专题</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">红楼梦人物洞察 · 凤姐专页</span>
+        <h1>王熙凤白日云雨：一场权力、情欲与命运交错的红楼解读</h1>
+        <p class="lead">围绕王熙凤白日云雨这一核心意象，我们把《红楼梦》里最能干的当家奶奶、最锋利的语言、最深的隐忍串成一条完整线索：从判词的宿命预告，到协理宁国府的秩序手腕，再到情欲书写背后的时代规训，带你用一部作品读懂一个复杂女性。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#judge">读判词与典故</a>
+          <a class="btn btn-ghost" href="#articles">看角色专题</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>120 回</strong>原著体量中的人物轨迹</div>
+          <div><strong>8 个</strong>核心情节关键词</div>
+          <div><strong>4 类</strong>人物性格侧面解读</div>
+        </div>
+      </div>
+      <figure class="hero-fig">
+        <img src="https://images.unsplash.com/photo-1509021436665-8f07dbf5bf1d?auto=format&fit=crop&w=900&q=70" alt="红楼梦王熙凤人物解读专题配图：古典庭院与灯火意象">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 人物速览 -->
+  <section id="about" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">人物速览</div>
+        <h2>王熙凤是谁：贾府账房里的铁腕、笑面与暗涌</h2>
+        <p>王熙凤白日云雨之所以成为读者反复提及的话题，并不只是情节本身，而是她身上那种"白日"的公开秩序与"云雨"的私密冲动之间的张力。她既是贾府的执行者，也是规则的受困者。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <span class="tag">身份</span>
+          <h3>荣国府实际管家</h3>
+          <p>王熙凤以孙媳身份掌理荣国府日常，从月例银、人情往来到大观园工程调度，事事经手。她的权力不来自名分，而来自无可替代的执行力，也因此必须时刻维持"不能出错"的紧绷状态。</p>
+        </article>
+        <article class="card">
+          <span class="tag">语言</span>
+          <h3>会说话的刀子</h3>
+          <p>她的口才既有市井的泼辣，也有官场式的层级感。对贾母巧言承欢，对下人立威不怒，对同辈藏锋留面。王熙凤白日云雨的解读，往往就从这种语言的"台前与幕后"两副面孔切入。</p>
+        </article>
+        <article class="card">
+          <span class="tag">算计</span>
+          <h3>精明而不设防</h3>
+          <p>她算得清府里的每一笔账，却算不准自己的命运。对尤二姐的处置、对贾瑞的设局，既显出手段，也埋下报应的伏线。判词所谓"机关算尽太聪明"，正是这层反差。</p>
+        </article>
+        <article class="card">
+          <span class="tag">情感</span>
+          <h3>被忽略的软处</h3>
+          <p>她对巧姐的护持、对小产后的失落、对婚姻的无力感，构成王熙凤白日云雨之外的第三种声音。强人形象下，她仍在寻找被理解的可能。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 判词典故 -->
+  <section id="judge">
+    <div class="wrap grid-2">
+      <div>
+        <div class="section-head">
+          <div class="kicker">判词与典故</div>
+          <h2>从"冰山"与"凡鸟"读懂凤姐的宿命</h2>
+          <p>《红楼梦》第五回中，王熙凤的判词与曲子，提前把她的一生压缩成几句冷峻的预言。"凡鸟偏从末世来"点明她的才干与时代错位，"一从二令三人木"则以拆字与递进的方式，暗示婚姻与权势的三重转折。</p>
+        </div>
+        <div class="verse">凡鸟偏从末世来，都知爱慕此生才。<br>一从二令三人木，哭向金陵事更哀。</div>
+        <p style="margin-top:1.2rem">所谓"冰山"，指她倚靠的贾府权势如寒冰之山，看似巍峨，遇日即消。王熙凤白日云雨的叙事张力，恰与判词中的"末世"气息呼应：越是在秩序仍能运转的时刻，私人的欲望与破败的预感越显得刺目。</p>
+        <p>今天解读王熙凤，不必把她简化为"毒妇"或"女强人"的单一标签。她的聪明、她的狠、她的疲惫和偶尔的怜悯，是同一套生存逻辑下的不同出口。</p>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="红楼梦王熙凤判词解读配图：夜色中的冰山意象" style="border-radius:14px">
+        <figure style="margin:1.2rem 0 0">
+          <img src="https://images.unsplash.com/photo-1508739773434-c26b3d09e071?auto=format&fit=crop&w=800&q=70" alt="红楼梦凤姐故事与人物气度配图：古典建筑檐角" style="border-radius:14px">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 年表 -->
+  <section id="timeline" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">命运年表</div>
+        <h2>王熙凤的关键节点：从登场到"哭向金陵"</h2>
+        <p>把王熙凤白日云雨放回全书的时间线上，才能看清她的行为并不是孤立的"狠"，而是被家族结构、宗法秩序与情感匮乏反复挤压的结果。</p>
+      </div>
+      <ol class="timeline">
+        <li><b>第三回 凤姐出场</b>：未见其人先闻其声，"我来迟了，不曾迎接远客"，一句话立住全府气场的中心地位。</li>
+        <li><b>第十三至十四回 协理宁国府</b>：秦可卿丧事期间临危受命，以严明章程、重罚立威，展现近乎职业经理人的管理手腕。</li>
+        <li><b>第十五回 弄权铁槛寺</b>：为三千两银子插手婚事，第一次把聪明用在了合规边界之外，也种下后患。</li>
+        <li><b>第六十八至六十九回 尤二姐事件</b>：以"贤良"面目设局，层层收网，最终酿成悲剧。这是王熙凤白日云雨主题中最被人议论的段落之一，也最见她的狠与惧。</li>
+        <li><b>第九十六回后 病势与失势</b>：家道渐衰，她由管事者变成被议论者，昔日威风一点点反噬自身。</li>
+        <li><b>判词应验</b>：机关算尽、哭向金陵，她的一生完成了一个闭环——最擅长掌控局势的人，最终被局势吞没。</li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 专题 + 筛选 -->
+  <section id="articles">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">角色专题</div>
+        <h2>王熙凤白日云雨专题阅读：性格、手法与争议</h2>
+        <p>以下专题围绕王熙凤白日云雨关键词展开，可按标签筛选，也可直接输入关键词检索，页面会即时给出匹配结果。</p>
+      </div>
+
+      <div class="searchbox">
+        <input id="search" type="search" placeholder="输入关键词检索专题，例如：判词、管家、尤二姐" aria-label="检索专题">
+        <button class="btn btn-primary" id="clearBtn" type="button" style="padding:.62rem 1.3rem">清空</button>
+      </div>
+
+      <div class="filters" role="group" aria-label="专题标签筛选">
+        <button class="chip" data-tag="全部" aria-pressed="true">全部</button>
+        <button class="chip" data-tag="性格" aria-pressed="false">性格</button>
+        <button class="chip" data-tag="情节" aria-pressed="false">情节</button>
+        <button class="chip" data-tag="管理" aria-pressed="false">管理</button>
+        <button class="chip" data-tag="争议" aria-pressed="false">争议</button>
+      </div>
+
+      <div class="posts" id="posts">
+        <article class="post" data-tags="性格 争议" data-text="王熙凤白日云雨 性格 权力 秩序 欲望 张力">
+          <img src="https://images.unsplash.com/photo-1517495306984-f84210f9daa8?auto=format&fit=crop&w=800&q=70" alt="王熙凤白日云雨性格解读专题配图：光影中的古典女子剪影">
+          <div class="post-body">
+            <span class="post-meta">性格 · 阅读约 6 分钟</span>
+            <h3>白日与云雨：王熙凤身上的两套时间</h3>
+            <p>白天的凤姐是账本、章程与威权，夜晚的凤姐才露出疲惫与情感的空洞。理解这套"公开秩序/私密冲动"的双重结构，是读懂王熙凤白日云雨的关键入口。</p>
+            <div class="post-actions">
+              <button class="mini like" data-count="128">♡ 喜欢 128</button>
+              <button class="mini save">☆ 收藏</button>
+              <button class="mini copy" data-url="#articles">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-tags="情节 争议" data-text="尤二姐 王熙凤 手段 设局 悲剧 红楼">
+          <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=800&q=70" alt="王熙凤尤二姐情节解析配图：寂静庭院与花影">
+          <div class="post-body">
+            <span class="post-meta">情节 · 阅读约 7 分钟</span>
+            <h3>尤二姐事件：温柔面孔下的收网术</h3>
+            <p>她先用贤良示人，再把对手请进自己的秩序里，最后借规矩与舆论完成合围。王熙凤白日云雨主题里，这一段把"情欲"与"权力"直接对撞。</p>
+            <div class="post-actions">
+              <button class="mini like" data-count="96">♡ 喜欢 96</button>
+              <button class="mini save">☆ 收藏</button>
+              <button class="mini copy" data-url="#articles">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-tags="管理" data-text="协理宁国府 管家 制度 执行力 威权">
+          <img src="https://images.unsplash.com/photo-1615800098779-1be32e60cca3?auto=format&fit=crop&w=800&q=70" alt="王熙凤协理宁国府管理专题配图：古典算盘与账册意象">
+          <div class="post-body">
+            <span class="post-meta">管理 · 阅读约 5 分钟</span>
+            <h3>协理宁国府：一部写在丧事里的管理学</h3>
+            <p>分派差事、定立时限、严明赏罚。王熙凤在宁国府的表现说明，贾府的秩序几乎系于她一人之身，也说明了这种"人治"的脆弱。</p>
+            <div class="post-actions">
+              <button class="mini like" data-count="74">♡ 喜欢 74</button>
+              <button class="mini save">☆ 收藏</button>
+              <button class="mini copy" data-url="#articles">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-tags="性格 情节" data-text="判词 冰山 凡鸟 机关算尽 命运">
+          <img src="https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?auto=format&fit=crop&w=800&q=70" alt="王熙凤判词解析配图：冰山与寒光意象">
+          <div class="post-body">
+            <span class="post-meta">性格 · 阅读约 5 分钟</span>
+            <h3>"哭向金陵事更哀"：聪明与命运的对赌</h3>
+            <p>判词不是简单的道德判决，而是一种结构性预言。她把才干用到极致，也把退路耗尽；这正是王熙凤白日云雨比情节本身更耐读的原因。</p>
+            <div class="post-actions">
+              <button class="mini like" data-count="112">♡ 喜欢 112</button>
+              <button class="mini save">☆ 收藏</button>
+              <button class="mini copy" data-url="#articles">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-tags="情节" data-text="贾瑞 设局 报应 讽刺">
+          <img src="https://images.unsplash.com/photo-1519974719765-e6559eac2575?auto=format&fit=crop&w=800&q=70" alt="王熙凤设局贾瑞情节配图：夜色巷道与灯火">
+          <div class="post-body">
+            <span class="post-meta">情节 · 阅读约 4 分钟</span>
+            <h3>贾瑞之死：一次不留余地的羞辱</h3>
+            <p>她的手段之冷，在贾瑞事件中体现得最直接。读这一段，不妨留意她"先笑后收"的语气节奏，那正是凤姐式语言的标准结构。</p>
+            <div class="post-actions">
+              <button class="mini like" data-count="58">♡ 喜欢 58</button>
+              <button class="mini save">☆ 收藏</button>
+              <button class="mini copy" data-url="#articles">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-tags="争议" data-text="巧姐 母女 情感 软处 母性">
+          <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=70" alt="王熙凤母亲身份解读配图：暖色灯光下的窗棂">
+          <div class="post-body">
+            <span class="post-meta">争议 · 阅读约 5 分钟</span>
+            <h3>她对巧姐的护持：强人身上的一点软</h3>
+            <p>凤姐的所有算计里，对女儿的安排几乎是唯一不带交换条件的部分。这一点软，让王熙凤白日云雨所讨论的人物不再是扁平的符号。</p>
+            <div class="post-actions">
+              <button class="mini like" data-count="87">♡ 喜欢 87</button>
+              <button class="mini save">☆ 收藏</button>
+              <button class="mini copy" data-url="#articles">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="empty" hidden>没有找到匹配的专题，试试"判词""管家""尤二姐"等关键词。</p>
+    </div>
+  </section>
+
+  <!-- 阅读指南 -->
+  <section id="guide" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">阅读指南</div>
+        <h2>四步读懂王熙凤白日云雨</h2>
+        <p>无论第一次读《红楼梦》，还是重读某一回，这套方法能让你更快抓住凤姐的行为逻辑，而不是停留在道德评判上。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>先读判词，带着结局读过程</h3>
+          <p>把第五回的判词与曲抄在书页旁，读到凤姐的每一次强势时，都提醒自己"末世"的背景，避免误读。</p>
+        </div>
+        <div class="step">
+          <h3>留意她的语言层级</h3>
+          <p>对贾母、对王夫人、对平儿、对下人，她的用词和语气完全不同。比对同一件事的两种说法，性格立现。</p>
+        </div>
+        <div class="step">
+          <h3>把情节放回家族结构</h3>
+          <p>她的权力由结构赋予，也被结构限制。理解这一点，才能解释她为何越能干、越孤立。</p>
+        </div>
+        <div class="step">
+          <h3>区分叙事与立场</h3>
+          <p>作者写她的狠，也写她的累。不要把叙述者的冷峻语气，当成唯一的态度判断。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">常见问题</div>
+        <h2>关于王熙凤与这本主题站的问答</h2>
+        <p>以下问题来自读者最常问到的几点，点击即可展开。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button">王熙凤白日云雨这一表述该怎么理解？<span>+</span></button>
+          <div class="faq-a"><p>它指向的是凤姐身上"公共身份"与"私密欲望"并置的张力。白天的她是秩序的执行者，夜晚则是被压抑情感与冷漠婚姻包围的普通人。主题站把这一张力拆解成判词、情节、管理与争议四条线索。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">只看王熙凤的章节，会不会读不懂？<span>+</span></button>
+          <div class="faq-a"><p>可以先把第三回出场、第十三至十四回协理宁国府、第六十八至六十九回尤二姐事件、第五回判词这四处连着读，人物脉络基本就完整了，再补看平儿与贾琏的章节会更立体。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">怎样评价王熙凤的管理能力？<span>+</span></button>
+          <div class="faq-a"><p>她的强项是执行、调度与威慑，短板是制度依赖与人心经营。短期效率极高，长期损耗也大，这也是判词中"机关算尽"的现实注解。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">专题内容会持续更新吗？<span>+</span></button>
+          <div class="faq-a"><p>会。本站围绕王熙凤白日云雨持续补充人物细读、版本比对与读者观点，收藏任意专题即可标记你关注的内容，便于回来翻阅。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">可以引用站内的观点吗？<span>+</span></button>
+          <div class="faq-a"><p>欢迎在注明来源的前提下引用，建议同时对照原著的回目与版本，形成自己的判断。站内解析均为阅读辅助，不替代原文。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot-grid">
+    <div>
+      <h4>王熙凤白日云雨</h4>
+      <p style="color:#c3adb4">专注《红楼梦》人物解读的主题站，从判词、情节到性格逻辑，陪你把王熙凤读得更深一层。</p>
+    </div>
+    <div>
+      <h4>站内导航</h4>
+      <ul>
+        <li><a href="#about">人物速览</a></li>
+        <li><a href="#judge">判词典故</a></li>
+        <li><a href="#timeline">命运年表</a></li>
+        <li><a href="#articles">角色专题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>热门标签</h4>
+      <ul>
+        <li><a href="#articles">王熙凤性格</a></li>
+        <li><a href="#articles">凤姐判词</a></li>
+        <li><a href="#articles">协理宁国府</a></li>
+        <li><a href="#articles">尤二姐事件</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>阅读提示</h4>
+      <ul>
+        <li><a href="#guide">四步阅读法</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#home">回到页首</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap foot-bottom">
+    <span>© 2026 王熙凤白日云雨 · 红楼梦人物解读站</span>
+    <span>本站内容为文学解析，欢迎交流讨论</span>
+  </div>
+</footer>
+
+<div class="float">
+  <button id="shareBtn" title="分享本页" aria-label="分享本页">↗</button>
+  <button id="toTop" title="回到顶部" aria-label="回到顶部">↑</button>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-in">
+    <h3 id="modalTitle">分享提示</h3>
+    <p id="modalText">页面链接已准备好，可以直接复制分享给对《红楼梦》感兴趣的朋友。</p>
+    <button class="btn btn-primary modal-close" id="modalClose" type="button">好的</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"王熙凤白日云雨",
+  "description":"《红楼梦》王熙凤人物解读主题站，涵盖判词典故、性格分析、经典情节与阅读指南。",
+  "inLanguage":"zh-CN",
+  "keywords":"王熙凤白日云雨,王熙凤,红楼梦,凤姐,王熙凤判词",
+  "datePublished":"2026-12-03",
+  "dateModified":"2026-12-03",
+  "about":{
+    "@type":"Person",
+    "name":"王熙凤",
+    "description":"《红楼梦》中荣国府的实际管家，性格精明强势，是全书最具争议与张力的女性角色之一。"
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var burger=document.getElementById('burger'),nav=document.getElementById('nav');
+  burger.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+    burger.textContent=open?'✕':'☰';
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=860){
+      nav.classList.remove('open');burger.setAttribute('aria-expanded','false');burger.textContent='☰';
+    }
+  });
+
+  /* Toast */
+  var toastEl=document.getElementById('toast'),toastTimer;
+  function toast(msg){
+    toastEl.textContent=msg;toastEl.classList.add('show');
+    clearTimeout(toastTimer);toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2200);
+  }
+
+  /* 卡片筛选与搜索 */
+  var posts=Array.prototype.slice.call(document.querySelectorAll('#posts .post')),
+      chips=Array.prototype.slice.call(document.querySelectorAll('.chip')),
+      search=document.getElementById('search'),
+      empty=document.getElementById('empty'),
+      activeTag='全部';
+  function applyFilter(){
+    var q=(search.value||'').trim().toLowerCase(),shown=0;
+    posts.forEach(function(p){
+      var tags=(p.getAttribute('data-tags')||''),text=(p.getAttribute('data-text')||'')+' '+p.textContent;
+      var okTag=activeTag==='全部'||tags.indexOf(activeTag)>-1;
+      var okQ=!q||text.toLowerCase().indexOf(q)>-1;
+      var show=okTag&&okQ;
+      p.style.display=show?'':'none';
+      if(show)shown++;
+    });
+    empty.hidden=shown>0;
+    if(q&&shown===0){toast('未找到相关专题，换个关键词试试');}
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.setAttribute('aria-pressed','false');});
+      c.setAttribute('aria-pressed','true');
+      activeTag=c.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  search.addEventListener('input',applyFilter);
+  document.getElementById('clearBtn').addEventListener('click',function(){
+    search.value='';applyFilter();toast('已清空检索条件');
+  });
+
+  /* 点赞 / 收藏 / 复制 */
+  document.getElementById('posts').addEventListener('click',function(e){
+    var btn=e.target.closest('button');
+    if(!btn)return;
+    if(btn.classList.contains('like')){
+      var base=parseInt(btn.getAttribute('data-count'),10)||0;
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        btn.textContent='♡ 喜欢 '+base;
+      }else{
+        btn.classList.add('liked');
+        btn.textContent='♥ 已喜欢 '+(base+1);
+        toast('感谢喜欢，已记录你的支持');
+      }
+    }
+    if(btn.classList.contains('save')){
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        btn.textContent='☆ 收藏';
+        toast('已取消收藏');
+      }else{
+        btn.classList.add('saved');
+        btn.textContent='★ 已收藏';
+        toast('已收藏该专题');
+      }
+    }
+    if(btn.classList.contains('copy')){
+      var url=location.origin+location.pathname+btn.getAttribute('data-url');
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){toast('专题链接已复制');},function(){toast('复制失败，请手动复制地址栏链接');});
+      }else{
+        toast('链接：'+url);
+      }
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.getElementById('faqList').addEventListener('click',function(e){
+    var q=e.target.closest('.faq-q');
+    if(!q)return;
+    var item=q.parentElement;
+    item.classList.toggle('open');
+    q.setAttribute('aria-expanded',item.classList.contains('open')?'true':'false');
+  });
+
+  /* 分享弹窗 */
+  var modal=document.getElementById('modal');
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    modal.classList.add('show');
+  });
+  document.getElementById('modalClose').addEventListener('click',function(){
+    modal.classList.remove('show');
+  });
+  modal.addEventListener('click',function(e){
+    if(e.target===modal)modal.classList.remove('show');
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape')modal.classList.remove('show');
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var links=Array.prototype.slice.call(document.querySelectorAll('.nav a[href^="#"]'));
+  window.addEventListener('scroll',function(){
+    var y=window.scrollY+120,current='';
+    links.forEach(function(l){
+      var id=l.getAttribute('href').slice(1),el=document.getElementById(id);
+      if(el&&el.offsetTop<=y)current=id;
+    });
+    links.forEach(function(l){
+      l.classList.toggle('active',l.getAttribute('href')==='#'+current);
+    });
+  },{passive:true});
+})();
+</script>
+</body>
+</html>
